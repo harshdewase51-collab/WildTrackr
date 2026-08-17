@@ -13,6 +13,7 @@ import sightingsRouter from "./routes/sightings";
 import identificationRouter from "./routes/identification";
 import occupancyRouter from "./routes/occupancy";
 import alertsRouter from "./routes/alerts";
+import sourceRouter from "./routes/source";
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -111,6 +112,7 @@ app.use("/api/sightings", sightingsRouter);
 app.use("/api/identification", identificationRouter);
 app.use("/api/occupancy", occupancyRouter);
 app.use("/api/alerts", alertsRouter);
+app.use("/api/source", sourceRouter);
 
 // Invalid JSON Body Handler
 app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction): void => {

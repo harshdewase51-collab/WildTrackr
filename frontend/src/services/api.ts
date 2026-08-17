@@ -185,4 +185,100 @@ export const apiService = {
     const res = await fetchJson<{ success: boolean; data: Alert[] }>("/alerts/review-queue");
     return res.data;
   },
+  
+  getSourceState: async (): Promise<SourceState> => {
+    const res = await fetchJson<{ success: boolean; data: SourceState }>("/source");
+    return res.data;
+  },
+  
+  discoverSources: async (): Promise<DiscoveredSource[]> => {
+    const res = await fetchJson<{ success: boolean; data: DiscoveredSource[] }>("/source/discover");
+    return res.data;
+  },
+  
+  selectSource: async (sourceId: string): Promise<DiscoveredSource> => {
+    const res = await fetchJson<{ success: boolean; data: DiscoveredSource }>("/source/select", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sourceId })
+    });
+    return res.data;
+  },
+  
+  scanSource: async (): Promise<ScanResult> => {
+    const res = await fetchJson<{ success: boolean; data: ScanResult }>("/source/scan", {
+      method: "POST"
+    });
+    return res.data;
+  },
+  
+  importSourceData: async (duplicateOption: "skip" | "overwrite" = "skip"): Promise<ImportResult> => {
+    const res = await fetchJson<{ success: boolean; data: ImportResult }>("/source/import", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ duplicateOption })
+    });
+    return res.data;
+  },
+  
+  getSourceStatus: async (): Promise<ImportResult> => {
+    const res = await fetchJson<{ success: boolean; data: ImportResult }>("/source/status");
+    return res.data;
+  },
+  
+  getSourceHistory: async (): Promise<ImportHistoryItem[]> => {
+    const res = await fetchJson<{ success: boolean; data: ImportHistoryItem[] }>("/source/history");
+    return res.data;
+  }
 };
+
+export interface SourceState {
+  currentSource: {
+    id: string;
+    name: string;
+    path: string;
+    type: string;
+    status: string;
+  } | null;
+  supportedTypes: string[];
+}
+
+export interface DiscoveredSource {
+  id: string;
+  name: string;
+  path: string;
+  type: string;
+  status: string;
+}
+
+export interface ScanResult {
+  imagesFound: number;
+  metadataRecords: number;
+  duplicateFiles: number;
+  invalidFiles: number;
+  unrecognizedFiles: number;
+  cameraStations: number;
+  gpsStatus: string;
+  warnings: string[];
+}
+
+export interface ImportResult {
+  status: string;
+  progress?: number;
+  importId?: string;
+  imagesImported?: number;
+  metadataRecords?: number;
+  cameraStations?: number;
+  duplicates?: number;
+  invalid?: number;
+  gps?: string;
+  error?: string;
+}
+
+export interface ImportHistoryItem {
+  date: string;
+  source: string;
+  type: string;
+  status: string;
+  records: string;
+}

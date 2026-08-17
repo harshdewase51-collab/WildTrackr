@@ -6,7 +6,7 @@
   "scripts": {
     "start": "tsx src/server.ts",
     "dev": "tsx watch src/server.ts",
-    "test": "tsx src/tests/health.test.ts && tsx src/tests/api.test.ts"
+    "test": "tsx src/tests/health.test.ts && tsx src/tests/api.test.ts && tsx src/tests/source.test.ts"
   },
   "keywords": [],
   "author": "",
