@@ -1,0 +1,16 @@
+{
+  "total_feature_vectors": 12,
+  "total_pairwise_comparisons": 66,
+  "high_similarity_pairs": 2,
+  "review_pairs": 3,
+  "low_similarity_pairs": 61,
+  "candidate_groups": 1,
+  "new_individual_candidates": 9,
+  "similarity_threshold": 0.8,
+  "review_threshold": 0.6,
+  "feature_version": "3C_v1",
+  "feature_dimension": 98,
+  "known_limitations": [
+    "No individual identity ground truth is currently available. Therefore candidate groups represent similarity-based hypotheses, not confirmed individual tiger identities."
+  ]
+}

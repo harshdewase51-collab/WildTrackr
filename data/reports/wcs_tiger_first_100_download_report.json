@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "requested_count": 100,
+    "downloaded_count": 100,
+    "failed_count": 1
+  },
+  "failures": [
+    {
+      "image_id": "59385afc-92d5-11e9-b522-000d3a74c7de",
+      "wcs_id": "d3020939.jpg",
+      "file_name": "animals/0400/1570.jpg",
+      "error": "Failed to download after retries"
+    }
+  ]
+}

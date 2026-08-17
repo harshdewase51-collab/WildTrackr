@@ -1,0 +1,17 @@
+{
+  "total_sightings": 100,
+  "valid_gps_count": 0,
+  "missing_gps_count": 100,
+  "invalid_gps_count": 0,
+  "unique_stations": 48,
+  "station_coordinate_conflicts": 0,
+  "valid_timestamps": 99,
+  "missing_timestamps": 1,
+  "unique_candidates": 10,
+  "unidentified_sightings": 88,
+  "processing_time": 0.0124,
+  "rerun_result": "PASS",
+  "known_limitations": [
+    "GPS coordinates are not available in the original WCS camera trap metadata. All locations are preserved by station name/code with gps_status set to NOT_AVAILABLE."
+  ]
+}

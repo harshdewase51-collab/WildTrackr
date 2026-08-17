@@ -1,0 +1,13 @@
+{
+  "total_sightings": 100,
+  "gps_valid": 0,
+  "gps_unavailable": 100,
+  "gps_invalid": 0,
+  "station_available": 48,
+  "station_missing": 0,
+  "timestamp_valid": 99,
+  "timestamp_missing": 1,
+  "timestamp_invalid": 0,
+  "unique_stations": 48,
+  "unique_candidates_spatial": 10
+}

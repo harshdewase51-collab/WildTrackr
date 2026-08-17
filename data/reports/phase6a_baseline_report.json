@@ -1,0 +1,38 @@
+{
+  "candidate_count": 10,
+  "sighting_count": 100,
+  "station_count": 48,
+  "valid_timestamps": 99,
+  "invalid_timestamps": 0,
+  "missing_timestamps": 1,
+  "gps_availability": "NOT_AVAILABLE",
+  "candidates_evaluated": 10,
+  "prolonged_absence_candidates": 7,
+  "new_station_candidates": 0,
+  "station_disappearance_events": 37,
+  "data_quality_changes": 1,
+  "gps_dependent_analyses_marked_not_evaluable": 41,
+  "processing_time": 0.3115,
+  "test_results": {
+    "TEST_1": "PASS",
+    "TEST_2": "PASS",
+    "TEST_3": "PASS",
+    "TEST_4": "PASS",
+    "TEST_5": "PASS",
+    "TEST_6": "PASS",
+    "TEST_7": "PASS",
+    "TEST_8": "PASS",
+    "TEST_9": "PASS",
+    "TEST_10": "PASS",
+    "TEST_11": "PASS",
+    "TEST_12": "PASS"
+  },
+  "rerun_result": "PASS",
+  "limitations": [
+    "GPS coordinates are not available in the original WCS camera trap metadata.",
+    "Current candidate identities are similarity-based hypotheses, not confirmed biological identities.",
+    "Convex hull is an engineering occupied-area estimate and NOT a statistically validated ecological home range.",
+    "UNIDENTIFIED sightings are excluded from candidate-specific occupancy.",
+    "Spatial overlap does not imply biological interaction."
+  ]
+}

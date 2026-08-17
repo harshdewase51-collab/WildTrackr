@@ -1,0 +1,92 @@
+[
+  {
+    "candidate_id": "CANDIDATE_001",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_002",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_003",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_004",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_005",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_006",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_007",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_008",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_009",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  },
+  {
+    "candidate_id": "CANDIDATE_010",
+    "status": "NOT_ESTIMABLE",
+    "area_m2": null,
+    "area_hectares": null,
+    "method": "GPS_UNAVAILABLE",
+    "point_count": 0,
+    "gps_valid_count": 0
+  }
+]

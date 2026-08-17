@@ -1,0 +1,123 @@
+{
+  "source_image": "image_0039.jpg",
+  "detected": true,
+  "confidence": 0.3828,
+  "bbox": {
+    "x": 560,
+    "y": 1002,
+    "width": 2016,
+    "height": 1217
+  },
+  "keypoints": [
+    {
+      "id": 0,
+      "x": 2225.88,
+      "y": 1597.37,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 1,
+      "x": 1923.01,
+      "y": 1322.09,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 2,
+      "x": 1898.54,
+      "y": 1088.49,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 3,
+      "x": 1073.22,
+      "y": 1204.7,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 4,
+      "x": 1314.84,
+      "y": 1631.9,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 5,
+      "x": 1080.88,
+      "y": 2097.82,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 6,
+      "x": 1233.18,
+      "y": 1933.18,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 7,
+      "x": 1013.3,
+      "y": 1925.34,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 8,
+      "x": 1794.5,
+      "y": 1789.55,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 9,
+      "x": 1659.57,
+      "y": 2196.34,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 10,
+      "x": 1823.78,
+      "y": 1723.04,
+      "visible": true,
+      "confidence": 1.0
+    },
+    {
+      "id": 11,
+      "x": 1864.63,
+      "y": 2170.5,
+      "visible": true,
+      "confidence": 1.0
+    }
+  ],
+  "model_path": "c:\\Users\\harsh\\OneDrive\\Documents\\WildTrackr Nagpur\\runs\\pose\\runs\\phase3b\\tiger_pose\\weights\\best.pt",
+  "model_class": "tiger",
+  "status": "DETECTED",
+  "processing_time_seconds": 0.1115,
+  "tiger_crop_quality": {
+    "width": 2016,
+    "height": 1217,
+    "aspect_ratio": 1.6565,
+    "brightness": 59.4355,
+    "contrast": 35.1043,
+    "sharpness": 26.2818,
+    "quality_status": "QUALITY_REVIEW_REQUIRED",
+    "file_size_bytes": 398353
+  },
+  "flank_candidate_quality": {
+    "width": 1092,
+    "height": 1328,
+    "aspect_ratio": 0.8223,
+    "brightness": 62.4894,
+    "contrast": 34.8182,
+    "sharpness": 26.3668,
+    "quality_status": "QUALITY_REVIEW_REQUIRED",
+    "file_size_bytes": 311007,
+    "extraction_method": "keypoint_enclosed_bbox: bounding box enclosing all visible keypoints (excluding nose/head at index 0) with a 10% padding"
+  },
+  "flank_extraction_method": "keypoint_enclosed_bbox: bounding box enclosing all visible keypoints (excluding nose/head at index 0) with a 10% padding"
+}

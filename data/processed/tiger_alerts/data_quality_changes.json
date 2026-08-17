@@ -1,0 +1,346 @@
+[
+  {
+    "change_id": "QUAL_011",
+    "candidate_id": "CANDIDATE_002",
+    "change_type": "DATA_QUALITY_CHANGE",
+    "evidence": {
+      "total_sightings": 1,
+      "valid_timestamps": 0,
+      "timestamp_coverage": 0.0
+    },
+    "reason": "Sighting record contains missing or unreadable timestamp metadata"
+  },
+  {
+    "change_id": "QUAL_052",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1709",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_053",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1729",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_054",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1750",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_055",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1815",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_056",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_550",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_057",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1862",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_058",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1885",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_059",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1891",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_060",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1905",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_061",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1932",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_062",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1940",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_063",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1966",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_064",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2001",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_065",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2008",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_066",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2059",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_067",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2071",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_068",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2161",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_069",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2187",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_070",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2211",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_071",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2212",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_072",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2215",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_073",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2224",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_074",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2225",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_075",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2253",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_076",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2247",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_077",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2248",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_078",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2278",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_079",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2289",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_080",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2363",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_081",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2396",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_082",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2399",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_083",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2409",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_084",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2425",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_085",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2437",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_086",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2535",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_087",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_2846",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  },
+  {
+    "change_id": "QUAL_088",
+    "change_type": "CAMERA_COVERAGE_CHANGE",
+    "evidence": {
+      "station_id": "STATION_1829",
+      "observation_count": 1
+    },
+    "reason": "Station has extremely low observation volume (only 1 sighting)"
+  }
+]

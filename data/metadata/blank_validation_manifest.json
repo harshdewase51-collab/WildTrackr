@@ -1,0 +1,1605 @@
+{
+  "count": 200,
+  "records": [
+    {
+      "image_id": "c7b27c53-92d4-11e9-ab69-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000001",
+      "original_file_name": "animals/0001/1914.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0001.jpg"
+    },
+    {
+      "image_id": "c7b27c55-92d4-11e9-b172-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000002",
+      "original_file_name": "animals/0001/1915.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0002.jpg"
+    },
+    {
+      "image_id": "c7b27c57-92d4-11e9-abda-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000003",
+      "original_file_name": "animals/0001/1916.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0003.jpg"
+    },
+    {
+      "image_id": "c7b2a27a-92d4-11e9-833b-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000004",
+      "original_file_name": "animals/0001/1917.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0004.jpg"
+    },
+    {
+      "image_id": "c7b2a27c-92d4-11e9-92fb-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000005",
+      "original_file_name": "animals/0001/1918.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0005.jpg"
+    },
+    {
+      "image_id": "c7b2a27e-92d4-11e9-bd65-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000006",
+      "original_file_name": "animals/0001/1919.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0006.jpg"
+    },
+    {
+      "image_id": "c7b2c98c-92d4-11e9-b3a7-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000007",
+      "original_file_name": "animals/0001/1920.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0007.jpg"
+    },
+    {
+      "image_id": "c7b2c98e-92d4-11e9-8ee2-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000008",
+      "original_file_name": "animals/0001/1921.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0008.jpg"
+    },
+    {
+      "image_id": "c7b2c990-92d4-11e9-973c-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000009",
+      "original_file_name": "animals/0001/1922.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0009.jpg"
+    },
+    {
+      "image_id": "c7b2c992-92d4-11e9-980f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000010",
+      "original_file_name": "animals/0001/1923.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0010.jpg"
+    },
+    {
+      "image_id": "c7b2f20c-92d4-11e9-a67f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000011",
+      "original_file_name": "animals/0001/1924.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0011.jpg"
+    },
+    {
+      "image_id": "c7b2f20e-92d4-11e9-8fee-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000012",
+      "original_file_name": "animals/0001/1925.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0012.jpg"
+    },
+    {
+      "image_id": "c7b2f210-92d4-11e9-9fd2-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000013",
+      "original_file_name": "animals/0001/1926.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0013.jpg"
+    },
+    {
+      "image_id": "c7b317a4-92d4-11e9-abc5-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000014",
+      "original_file_name": "animals/0001/1927.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0014.jpg"
+    },
+    {
+      "image_id": "c7b317a6-92d4-11e9-b842-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000015",
+      "original_file_name": "animals/0001/1928.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0015.jpg"
+    },
+    {
+      "image_id": "c7b317a8-92d4-11e9-9ef3-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000016",
+      "original_file_name": "animals/0001/1929.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0016.jpg"
+    },
+    {
+      "image_id": "c7b317aa-92d4-11e9-9f5d-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000017",
+      "original_file_name": "animals/0001/1930.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0017.jpg"
+    },
+    {
+      "image_id": "c7b33eb8-92d4-11e9-9e29-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000018",
+      "original_file_name": "animals/0001/1931.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0018.jpg"
+    },
+    {
+      "image_id": "c7b33eba-92d4-11e9-ba49-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000019",
+      "original_file_name": "animals/0001/1932.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0019.jpg"
+    },
+    {
+      "image_id": "c7b33ebc-92d4-11e9-b236-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000020",
+      "original_file_name": "animals/0001/1933.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0020.jpg"
+    },
+    {
+      "image_id": "c7b36602-92d4-11e9-ba37-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000021",
+      "original_file_name": "animals/0001/1934.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0021.jpg"
+    },
+    {
+      "image_id": "c7b36604-92d4-11e9-b0c0-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000022",
+      "original_file_name": "animals/0001/1935.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0022.jpg"
+    },
+    {
+      "image_id": "c7b36606-92d4-11e9-97b7-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000023",
+      "original_file_name": "animals/0001/1936.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0023.jpg"
+    },
+    {
+      "image_id": "c7b36608-92d4-11e9-ba6f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000024",
+      "original_file_name": "animals/0001/1937.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0024.jpg"
+    },
+    {
+      "image_id": "c7b40272-92d4-11e9-94cc-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000037",
+      "original_file_name": "animals/0001/1950.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0025.jpg"
+    },
+    {
+      "image_id": "c7b4293e-92d4-11e9-85b6-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000038",
+      "original_file_name": "animals/0001/1951.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0026.jpg"
+    },
+    {
+      "image_id": "c7b42940-92d4-11e9-a2a7-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000039",
+      "original_file_name": "animals/0001/1952.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0027.jpg"
+    },
+    {
+      "image_id": "c7b42942-92d4-11e9-933c-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000040",
+      "original_file_name": "animals/0001/1953.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0028.jpg"
+    },
+    {
+      "image_id": "c7b42944-92d4-11e9-9053-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000041",
+      "original_file_name": "animals/0001/1954.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0029.jpg"
+    },
+    {
+      "image_id": "c7b45083-92d4-11e9-9b95-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000042",
+      "original_file_name": "animals/0001/1955.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0030.jpg"
+    },
+    {
+      "image_id": "c7b45085-92d4-11e9-8df0-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000043",
+      "original_file_name": "animals/0001/1956.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0031.jpg"
+    },
+    {
+      "image_id": "c7b45087-92d4-11e9-9780-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000044",
+      "original_file_name": "animals/0001/1957.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0032.jpg"
+    },
+    {
+      "image_id": "c7b47a14-92d4-11e9-9429-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000045",
+      "original_file_name": "animals/0001/1958.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0033.jpg"
+    },
+    {
+      "image_id": "c7b47a16-92d4-11e9-8ef3-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000046",
+      "original_file_name": "animals/0001/1959.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0034.jpg"
+    },
+    {
+      "image_id": "c7b47a18-92d4-11e9-b654-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000047",
+      "original_file_name": "animals/0001/1960.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0035.jpg"
+    },
+    {
+      "image_id": "c7b47a1a-92d4-11e9-8ff6-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000048",
+      "original_file_name": "animals/0001/1961.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0036.jpg"
+    },
+    {
+      "image_id": "c7b49e4b-92d4-11e9-943d-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000049",
+      "original_file_name": "animals/0001/1962.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0037.jpg"
+    },
+    {
+      "image_id": "c7b49e4d-92d4-11e9-a46e-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000050",
+      "original_file_name": "animals/0001/1963.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0038.jpg"
+    },
+    {
+      "image_id": "c7b49e4f-92d4-11e9-a23b-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000051",
+      "original_file_name": "animals/0001/1964.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0039.jpg"
+    },
+    {
+      "image_id": "c7b4c56c-92d4-11e9-97c9-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000052",
+      "original_file_name": "animals/0001/1965.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0040.jpg"
+    },
+    {
+      "image_id": "c7b4c56e-92d4-11e9-aec5-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000053",
+      "original_file_name": "animals/0001/1966.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0041.jpg"
+    },
+    {
+      "image_id": "c7b4c570-92d4-11e9-a40a-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000054",
+      "original_file_name": "animals/0001/1967.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0042.jpg"
+    },
+    {
+      "image_id": "c7b4c572-92d4-11e9-b928-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000055",
+      "original_file_name": "animals/0001/1968.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0043.jpg"
+    },
+    {
+      "image_id": "c7b4edd1-92d4-11e9-b013-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000056",
+      "original_file_name": "animals/0001/1969.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0044.jpg"
+    },
+    {
+      "image_id": "c7b4edd3-92d4-11e9-84fe-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000057",
+      "original_file_name": "animals/0001/1970.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0045.jpg"
+    },
+    {
+      "image_id": "c7b4edd5-92d4-11e9-8ac4-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000058",
+      "original_file_name": "animals/0001/1971.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0046.jpg"
+    },
+    {
+      "image_id": "c7b514d0-92d4-11e9-b861-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000059",
+      "original_file_name": "animals/0001/1972.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0047.jpg"
+    },
+    {
+      "image_id": "c7b514d2-92d4-11e9-b097-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000060",
+      "original_file_name": "animals/0001/1973.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0048.jpg"
+    },
+    {
+      "image_id": "c7b514d4-92d4-11e9-93e9-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000061",
+      "original_file_name": "animals/0001/1974.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0049.jpg"
+    },
+    {
+      "image_id": "c7b514d6-92d4-11e9-9d0b-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000062",
+      "original_file_name": "animals/0001/1975.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0050.jpg"
+    },
+    {
+      "image_id": "c7b53a91-92d4-11e9-b9b4-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000063",
+      "original_file_name": "animals/0001/1976.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0051.jpg"
+    },
+    {
+      "image_id": "c7b53a93-92d4-11e9-8431-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000064",
+      "original_file_name": "animals/0001/1977.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0052.jpg"
+    },
+    {
+      "image_id": "c7b53a95-92d4-11e9-bc69-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000065",
+      "original_file_name": "animals/0001/1978.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0053.jpg"
+    },
+    {
+      "image_id": "c7b561d0-92d4-11e9-806a-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000066",
+      "original_file_name": "animals/0001/1979.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0054.jpg"
+    },
+    {
+      "image_id": "c7b561d2-92d4-11e9-b476-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000067",
+      "original_file_name": "animals/0001/1980.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0055.jpg"
+    },
+    {
+      "image_id": "c7b561d4-92d4-11e9-839e-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000068",
+      "original_file_name": "animals/0001/1981.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0056.jpg"
+    },
+    {
+      "image_id": "c7b561d6-92d4-11e9-aa8f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000069",
+      "original_file_name": "animals/0001/1982.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0057.jpg"
+    },
+    {
+      "image_id": "c7b58931-92d4-11e9-84d0-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000070",
+      "original_file_name": "animals/0001/1983.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0058.jpg"
+    },
+    {
+      "image_id": "c7b58933-92d4-11e9-8b02-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000071",
+      "original_file_name": "animals/0001/1984.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0059.jpg"
+    },
+    {
+      "image_id": "c7b58935-92d4-11e9-95a4-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000072",
+      "original_file_name": "animals/0001/1985.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0060.jpg"
+    },
+    {
+      "image_id": "c7b5afec-92d4-11e9-8ffd-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000073",
+      "original_file_name": "animals/0001/1986.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0061.jpg"
+    },
+    {
+      "image_id": "c7b5afee-92d4-11e9-b57f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000074",
+      "original_file_name": "animals/0001/1987.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0062.jpg"
+    },
+    {
+      "image_id": "c7b5aff0-92d4-11e9-93d9-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000075",
+      "original_file_name": "animals/0001/1988.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0063.jpg"
+    },
+    {
+      "image_id": "c7b5aff2-92d4-11e9-ab37-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000076",
+      "original_file_name": "animals/0001/1989.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0064.jpg"
+    },
+    {
+      "image_id": "c7b5d727-92d4-11e9-bacb-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000077",
+      "original_file_name": "animals/0001/1990.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0065.jpg"
+    },
+    {
+      "image_id": "c7b5d729-92d4-11e9-964e-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000078",
+      "original_file_name": "animals/0001/1991.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0066.jpg"
+    },
+    {
+      "image_id": "c7b5d72b-92d4-11e9-8398-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000079",
+      "original_file_name": "animals/0001/1992.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0067.jpg"
+    },
+    {
+      "image_id": "c7b5fe36-92d4-11e9-b0ac-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000080",
+      "original_file_name": "animals/0001/1993.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0068.jpg"
+    },
+    {
+      "image_id": "c7b67364-92d4-11e9-981f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000081",
+      "original_file_name": "animals/0001/1994.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0069.jpg"
+    },
+    {
+      "image_id": "c7b69a38-92d4-11e9-8620-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000082",
+      "original_file_name": "animals/0001/1995.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0070.jpg"
+    },
+    {
+      "image_id": "c7b69a3a-92d4-11e9-bb76-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000083",
+      "original_file_name": "animals/0001/1996.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0071.jpg"
+    },
+    {
+      "image_id": "c7b69a3c-92d4-11e9-a186-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000084",
+      "original_file_name": "animals/0001/1997.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0072.jpg"
+    },
+    {
+      "image_id": "c7b69a3e-92d4-11e9-8cc6-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000085",
+      "original_file_name": "animals/0001/1998.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0073.jpg"
+    },
+    {
+      "image_id": "c7b6c181-92d4-11e9-922a-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000086",
+      "original_file_name": "animals/0001/1999.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0074.jpg"
+    },
+    {
+      "image_id": "c7b6c183-92d4-11e9-a3f7-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000087",
+      "original_file_name": "animals/0002/0000.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0075.jpg"
+    },
+    {
+      "image_id": "c7b6c185-92d4-11e9-a256-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000088",
+      "original_file_name": "animals/0002/0001.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0076.jpg"
+    },
+    {
+      "image_id": "c7b6e9b6-92d4-11e9-b1ad-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000089",
+      "original_file_name": "animals/0002/0002.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0077.jpg"
+    },
+    {
+      "image_id": "c7b6e9b8-92d4-11e9-9820-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000090",
+      "original_file_name": "animals/0002/0003.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0078.jpg"
+    },
+    {
+      "image_id": "c7b6e9ba-92d4-11e9-ab64-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000091",
+      "original_file_name": "animals/0002/0004.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0079.jpg"
+    },
+    {
+      "image_id": "c7b6e9bc-92d4-11e9-b39f-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000092",
+      "original_file_name": "animals/0002/0005.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0080.jpg"
+    },
+    {
+      "image_id": "c7b70fb7-92d4-11e9-a422-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000093",
+      "original_file_name": "animals/0002/0006.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0081.jpg"
+    },
+    {
+      "image_id": "c7b70fb9-92d4-11e9-afcb-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000094",
+      "original_file_name": "animals/0002/0007.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0082.jpg"
+    },
+    {
+      "image_id": "c7b70fbb-92d4-11e9-bffc-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000095",
+      "original_file_name": "animals/0002/0008.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0083.jpg"
+    },
+    {
+      "image_id": "c7b736ca-92d4-11e9-a25d-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000096",
+      "original_file_name": "animals/0002/0009.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0084.jpg"
+    },
+    {
+      "image_id": "c7b736cc-92d4-11e9-b9b1-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000097",
+      "original_file_name": "animals/0002/0010.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0085.jpg"
+    },
+    {
+      "image_id": "c7b736ce-92d4-11e9-b3ba-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000098",
+      "original_file_name": "animals/0002/0011.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0086.jpg"
+    },
+    {
+      "image_id": "c7b736d0-92d4-11e9-9a45-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000099",
+      "original_file_name": "animals/0002/0012.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0087.jpg"
+    },
+    {
+      "image_id": "c7b75d95-92d4-11e9-882c-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000100",
+      "original_file_name": "animals/0002/0013.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0088.jpg"
+    },
+    {
+      "image_id": "c7b75d97-92d4-11e9-8491-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000101",
+      "original_file_name": "animals/0002/0014.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0089.jpg"
+    },
+    {
+      "image_id": "c7b75d99-92d4-11e9-9d58-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000102",
+      "original_file_name": "animals/0002/0015.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0090.jpg"
+    },
+    {
+      "image_id": "c7b78480-92d4-11e9-aae1-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000103",
+      "original_file_name": "animals/0002/0016.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0091.jpg"
+    },
+    {
+      "image_id": "c7b78482-92d4-11e9-a727-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000104",
+      "original_file_name": "animals/0002/0017.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0092.jpg"
+    },
+    {
+      "image_id": "c7b78484-92d4-11e9-aadf-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000105",
+      "original_file_name": "animals/0002/0018.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0093.jpg"
+    },
+    {
+      "image_id": "c7b7ab94-92d4-11e9-85e0-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000106",
+      "original_file_name": "animals/0002/0019.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0094.jpg"
+    },
+    {
+      "image_id": "c7b7ab96-92d4-11e9-9480-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000107",
+      "original_file_name": "animals/0002/0020.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0095.jpg"
+    },
+    {
+      "image_id": "c7b7ab98-92d4-11e9-a592-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000108",
+      "original_file_name": "animals/0002/0021.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0096.jpg"
+    },
+    {
+      "image_id": "c7b7ab9a-92d4-11e9-a7f6-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000109",
+      "original_file_name": "animals/0002/0022.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0097.jpg"
+    },
+    {
+      "image_id": "c7b7d298-92d4-11e9-96ea-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000110",
+      "original_file_name": "animals/0002/0023.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0098.jpg"
+    },
+    {
+      "image_id": "c7b7d29a-92d4-11e9-babb-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000111",
+      "original_file_name": "animals/0002/0024.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0099.jpg"
+    },
+    {
+      "image_id": "c7b7d29c-92d4-11e9-8bb5-000d3a74c7de",
+      "original_wcs_id": "ken-003-d0001-i000112",
+      "original_file_name": "animals/0002/0025.jpg",
+      "category": "empty",
+      "ground_truth": "blank",
+      "local_path": "data/raw/blank_validation/image_0100.jpg"
+    },
+    {
+      "image_id": "c6fe0cba-92d4-11e9-ac1e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000010",
+      "original_file_name": "animals/0000/0000.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0101.jpg"
+    },
+    {
+      "image_id": "c6fea8fa-92d4-11e9-a58a-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000011",
+      "original_file_name": "animals/0000/0001.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0102.jpg"
+    },
+    {
+      "image_id": "c6fea8fc-92d4-11e9-8c7a-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000012",
+      "original_file_name": "animals/0000/0002.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0103.jpg"
+    },
+    {
+      "image_id": "c6fed00c-92d4-11e9-97a0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000013",
+      "original_file_name": "animals/0000/0003.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0104.jpg"
+    },
+    {
+      "image_id": "c6fed00e-92d4-11e9-97d9-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000014",
+      "original_file_name": "animals/0000/0004.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0105.jpg"
+    },
+    {
+      "image_id": "c6fed010-92d4-11e9-b4b0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000015",
+      "original_file_name": "animals/0000/0005.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0106.jpg"
+    },
+    {
+      "image_id": "c6fef724-92d4-11e9-8fa8-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000016",
+      "original_file_name": "animals/0000/0006.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0107.jpg"
+    },
+    {
+      "image_id": "c6fef726-92d4-11e9-927f-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000017",
+      "original_file_name": "animals/0000/0007.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0108.jpg"
+    },
+    {
+      "image_id": "c6fef728-92d4-11e9-bfe2-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000018",
+      "original_file_name": "animals/0000/0008.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0109.jpg"
+    },
+    {
+      "image_id": "c6ff1e46-92d4-11e9-913d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000019",
+      "original_file_name": "animals/0000/0009.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0110.jpg"
+    },
+    {
+      "image_id": "c6ff1e48-92d4-11e9-b4a8-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000020",
+      "original_file_name": "animals/0000/0010.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0111.jpg"
+    },
+    {
+      "image_id": "c6ff1e4a-92d4-11e9-be2b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000021",
+      "original_file_name": "animals/0000/0011.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0112.jpg"
+    },
+    {
+      "image_id": "c6ff1e4c-92d4-11e9-a390-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000022",
+      "original_file_name": "animals/0000/0012.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0113.jpg"
+    },
+    {
+      "image_id": "c6ff4541-92d4-11e9-93c4-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000023",
+      "original_file_name": "animals/0000/0013.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0114.jpg"
+    },
+    {
+      "image_id": "c6ff4543-92d4-11e9-982b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000024",
+      "original_file_name": "animals/0000/0014.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0115.jpg"
+    },
+    {
+      "image_id": "c6ff4545-92d4-11e9-8a62-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000025",
+      "original_file_name": "animals/0000/0015.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0116.jpg"
+    },
+    {
+      "image_id": "c6ff6c52-92d4-11e9-a29e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000026",
+      "original_file_name": "animals/0000/0016.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0117.jpg"
+    },
+    {
+      "image_id": "c6ff6c54-92d4-11e9-9879-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000027",
+      "original_file_name": "animals/0000/0017.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0118.jpg"
+    },
+    {
+      "image_id": "c6ff6c56-92d4-11e9-b211-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000028",
+      "original_file_name": "animals/0000/0018.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0119.jpg"
+    },
+    {
+      "image_id": "c6ff6c58-92d4-11e9-b1c4-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000029",
+      "original_file_name": "animals/0000/0019.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0120.jpg"
+    },
+    {
+      "image_id": "c6ff9363-92d4-11e9-9029-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000030",
+      "original_file_name": "animals/0000/0020.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0121.jpg"
+    },
+    {
+      "image_id": "c6ff9365-92d4-11e9-a78b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000031",
+      "original_file_name": "animals/0000/0021.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0122.jpg"
+    },
+    {
+      "image_id": "c6ff9367-92d4-11e9-8a75-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000032",
+      "original_file_name": "animals/0000/0022.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0123.jpg"
+    },
+    {
+      "image_id": "c6ffba76-92d4-11e9-9a13-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000033",
+      "original_file_name": "animals/0000/0023.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0124.jpg"
+    },
+    {
+      "image_id": "c6ffba78-92d4-11e9-968e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000034",
+      "original_file_name": "animals/0000/0024.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0125.jpg"
+    },
+    {
+      "image_id": "c6ffba7a-92d4-11e9-9b1b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000035",
+      "original_file_name": "animals/0000/0025.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0126.jpg"
+    },
+    {
+      "image_id": "c6ffe180-92d4-11e9-9bd0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0005-i000036",
+      "original_file_name": "animals/0000/0026.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0127.jpg"
+    },
+    {
+      "image_id": "c6ffe182-92d4-11e9-8eb8-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000037",
+      "original_file_name": "animals/0000/0027.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0128.jpg"
+    },
+    {
+      "image_id": "c6ffe184-92d4-11e9-8d62-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000038",
+      "original_file_name": "animals/0000/0028.jpg",
+      "category": "dasyprocta punctata",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0129.jpg"
+    },
+    {
+      "image_id": "c6ffe186-92d4-11e9-ba92-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000041",
+      "original_file_name": "animals/0000/0029.jpg",
+      "category": "dasyprocta punctata",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0130.jpg"
+    },
+    {
+      "image_id": "c7000891-92d4-11e9-9506-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000047",
+      "original_file_name": "animals/0000/0030.jpg",
+      "category": "cuniculus paca",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0131.jpg"
+    },
+    {
+      "image_id": "c7000893-92d4-11e9-8f3d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000048",
+      "original_file_name": "animals/0000/0031.jpg",
+      "category": "sciurus spadiceus",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0132.jpg"
+    },
+    {
+      "image_id": "c7000895-92d4-11e9-b18c-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000049",
+      "original_file_name": "animals/0000/0032.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0133.jpg"
+    },
+    {
+      "image_id": "c7002f9c-92d4-11e9-a657-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000050",
+      "original_file_name": "animals/0000/0033.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0134.jpg"
+    },
+    {
+      "image_id": "c7002f9e-92d4-11e9-9f56-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000051",
+      "original_file_name": "animals/0000/0034.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0135.jpg"
+    },
+    {
+      "image_id": "c7002fa0-92d4-11e9-b00a-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000052",
+      "original_file_name": "animals/0000/0035.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0136.jpg"
+    },
+    {
+      "image_id": "c70056b0-92d4-11e9-affb-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000053",
+      "original_file_name": "animals/0000/0036.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0137.jpg"
+    },
+    {
+      "image_id": "c70056b2-92d4-11e9-94f3-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000054",
+      "original_file_name": "animals/0000/0037.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0138.jpg"
+    },
+    {
+      "image_id": "c70056b4-92d4-11e9-bbfd-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000055",
+      "original_file_name": "animals/0000/0038.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0139.jpg"
+    },
+    {
+      "image_id": "c70056b6-92d4-11e9-a19b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000056",
+      "original_file_name": "animals/0000/0039.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0140.jpg"
+    },
+    {
+      "image_id": "c7007dc3-92d4-11e9-8828-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000057",
+      "original_file_name": "animals/0000/0040.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0141.jpg"
+    },
+    {
+      "image_id": "c7007dc5-92d4-11e9-9625-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000058",
+      "original_file_name": "animals/0000/0041.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0142.jpg"
+    },
+    {
+      "image_id": "c7007dc7-92d4-11e9-895c-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000059",
+      "original_file_name": "animals/0000/0042.jpg",
+      "category": "puma concolor",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0143.jpg"
+    },
+    {
+      "image_id": "c700a4ca-92d4-11e9-80fc-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000060",
+      "original_file_name": "animals/0000/0043.jpg",
+      "category": "tapirus terrestris",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0144.jpg"
+    },
+    {
+      "image_id": "c700a4cc-92d4-11e9-8331-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0001-i000061",
+      "original_file_name": "animals/0000/0044.jpg",
+      "category": "tapirus terrestris",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0145.jpg"
+    },
+    {
+      "image_id": "c700a4ce-92d4-11e9-a75a-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000069",
+      "original_file_name": "animals/0000/0045.jpg",
+      "category": "pecari tajacu",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0146.jpg"
+    },
+    {
+      "image_id": "c700cbda-92d4-11e9-aa1d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000070",
+      "original_file_name": "animals/0000/0046.jpg",
+      "category": "pecari tajacu",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0147.jpg"
+    },
+    {
+      "image_id": "c700cbdc-92d4-11e9-b7f4-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000071",
+      "original_file_name": "animals/0000/0047.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0148.jpg"
+    },
+    {
+      "image_id": "c700cbde-92d4-11e9-9cb1-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000072",
+      "original_file_name": "animals/0000/0048.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0149.jpg"
+    },
+    {
+      "image_id": "c700cbe0-92d4-11e9-bef5-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000073",
+      "original_file_name": "animals/0000/0049.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0150.jpg"
+    },
+    {
+      "image_id": "c700f2ee-92d4-11e9-87a4-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000074",
+      "original_file_name": "animals/0000/0050.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0151.jpg"
+    },
+    {
+      "image_id": "c700f2f0-92d4-11e9-8348-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000075",
+      "original_file_name": "animals/0000/0051.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0152.jpg"
+    },
+    {
+      "image_id": "c700f2f2-92d4-11e9-a4dc-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000076",
+      "original_file_name": "animals/0000/0052.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0153.jpg"
+    },
+    {
+      "image_id": "c7011a00-92d4-11e9-bc16-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000077",
+      "original_file_name": "animals/0000/0053.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0154.jpg"
+    },
+    {
+      "image_id": "c7011a02-92d4-11e9-a81f-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000078",
+      "original_file_name": "animals/0000/0054.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0155.jpg"
+    },
+    {
+      "image_id": "c7011a04-92d4-11e9-91db-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000079",
+      "original_file_name": "animals/0000/0055.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0156.jpg"
+    },
+    {
+      "image_id": "c7011a06-92d4-11e9-af02-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000080",
+      "original_file_name": "animals/0000/0056.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0157.jpg"
+    },
+    {
+      "image_id": "c701410b-92d4-11e9-ae73-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000081",
+      "original_file_name": "animals/0000/0057.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0158.jpg"
+    },
+    {
+      "image_id": "c701410d-92d4-11e9-a6bb-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000082",
+      "original_file_name": "animals/0000/0058.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0159.jpg"
+    },
+    {
+      "image_id": "c701410f-92d4-11e9-9fc0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000083",
+      "original_file_name": "animals/0000/0059.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0160.jpg"
+    },
+    {
+      "image_id": "c701681c-92d4-11e9-b8cb-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000084",
+      "original_file_name": "animals/0000/0060.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0161.jpg"
+    },
+    {
+      "image_id": "c701681e-92d4-11e9-bcae-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000085",
+      "original_file_name": "animals/0000/0061.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0162.jpg"
+    },
+    {
+      "image_id": "c7016820-92d4-11e9-8c4e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000086",
+      "original_file_name": "animals/0000/0062.jpg",
+      "category": "mazama americana",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0163.jpg"
+    },
+    {
+      "image_id": "c7018f34-92d4-11e9-af3d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000087",
+      "original_file_name": "animals/0000/0063.jpg",
+      "category": "mazama americana",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0164.jpg"
+    },
+    {
+      "image_id": "c7018f36-92d4-11e9-a95d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000088",
+      "original_file_name": "animals/0000/0064.jpg",
+      "category": "mazama americana",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0165.jpg"
+    },
+    {
+      "image_id": "c7018f38-92d4-11e9-b667-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000089",
+      "original_file_name": "animals/0000/0065.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0166.jpg"
+    },
+    {
+      "image_id": "c7018f3a-92d4-11e9-8828-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000090",
+      "original_file_name": "animals/0000/0066.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0167.jpg"
+    },
+    {
+      "image_id": "c701b647-92d4-11e9-becf-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000091",
+      "original_file_name": "animals/0000/0067.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0168.jpg"
+    },
+    {
+      "image_id": "c701b649-92d4-11e9-8e67-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000092",
+      "original_file_name": "animals/0000/0068.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0169.jpg"
+    },
+    {
+      "image_id": "c701b64b-92d4-11e9-9957-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000093",
+      "original_file_name": "animals/0000/0069.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0170.jpg"
+    },
+    {
+      "image_id": "c701dd54-92d4-11e9-908e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000094",
+      "original_file_name": "animals/0000/0070.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0171.jpg"
+    },
+    {
+      "image_id": "c701dd56-92d4-11e9-99cf-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0028-i000095",
+      "original_file_name": "animals/0000/0071.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0172.jpg"
+    },
+    {
+      "image_id": "c701dd58-92d4-11e9-ba44-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000101",
+      "original_file_name": "animals/0000/0072.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0173.jpg"
+    },
+    {
+      "image_id": "c702045e-92d4-11e9-8d16-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000102",
+      "original_file_name": "animals/0000/0073.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0174.jpg"
+    },
+    {
+      "image_id": "c7020460-92d4-11e9-8c10-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000103",
+      "original_file_name": "animals/0000/0074.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0175.jpg"
+    },
+    {
+      "image_id": "c7020462-92d4-11e9-99ab-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000104",
+      "original_file_name": "animals/0000/0075.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0176.jpg"
+    },
+    {
+      "image_id": "c7020464-92d4-11e9-9be9-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000105",
+      "original_file_name": "animals/0000/0076.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0177.jpg"
+    },
+    {
+      "image_id": "c7022be4-92d4-11e9-b19c-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000110",
+      "original_file_name": "animals/0000/0077.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0178.jpg"
+    },
+    {
+      "image_id": "c7022be6-92d4-11e9-bf1e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000111",
+      "original_file_name": "animals/0000/0078.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0179.jpg"
+    },
+    {
+      "image_id": "c7022be8-92d4-11e9-8e5c-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000112",
+      "original_file_name": "animals/0000/0079.jpg",
+      "category": "dasyprocta punctata",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0180.jpg"
+    },
+    {
+      "image_id": "c702527e-92d4-11e9-a756-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000113",
+      "original_file_name": "animals/0000/0080.jpg",
+      "category": "leopardus pardalis",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0181.jpg"
+    },
+    {
+      "image_id": "c7025280-92d4-11e9-898b-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000114",
+      "original_file_name": "animals/0000/0081.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0182.jpg"
+    },
+    {
+      "image_id": "c7025282-92d4-11e9-b571-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000115",
+      "original_file_name": "animals/0000/0082.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0183.jpg"
+    },
+    {
+      "image_id": "c7025284-92d4-11e9-930f-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000116",
+      "original_file_name": "animals/0000/0083.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0184.jpg"
+    },
+    {
+      "image_id": "c7027991-92d4-11e9-9628-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000117",
+      "original_file_name": "animals/0000/0084.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0185.jpg"
+    },
+    {
+      "image_id": "c7027993-92d4-11e9-ac9c-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000118",
+      "original_file_name": "animals/0000/0085.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0186.jpg"
+    },
+    {
+      "image_id": "c7027995-92d4-11e9-a547-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000119",
+      "original_file_name": "animals/0000/0086.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0187.jpg"
+    },
+    {
+      "image_id": "c702a09c-92d4-11e9-9d4e-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000120",
+      "original_file_name": "animals/0000/0087.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0188.jpg"
+    },
+    {
+      "image_id": "c702a09e-92d4-11e9-8c04-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000121",
+      "original_file_name": "animals/0000/0088.jpg",
+      "category": "psophia leucoptera",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0189.jpg"
+    },
+    {
+      "image_id": "c702a0a0-92d4-11e9-89e6-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0027-i000122",
+      "original_file_name": "animals/0000/0089.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0190.jpg"
+    },
+    {
+      "image_id": "c702c7b0-92d4-11e9-94e6-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000131",
+      "original_file_name": "animals/0000/0090.jpg",
+      "category": "tayassu pecari",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0191.jpg"
+    },
+    {
+      "image_id": "c702c7b2-92d4-11e9-b0ef-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000132",
+      "original_file_name": "animals/0000/0091.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0192.jpg"
+    },
+    {
+      "image_id": "c702c7b4-92d4-11e9-9597-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000133",
+      "original_file_name": "animals/0000/0092.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0193.jpg"
+    },
+    {
+      "image_id": "c702c7b6-92d4-11e9-9942-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000134",
+      "original_file_name": "animals/0000/0093.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0194.jpg"
+    },
+    {
+      "image_id": "c702eec0-92d4-11e9-aa3f-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000135",
+      "original_file_name": "animals/0000/0094.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0195.jpg"
+    },
+    {
+      "image_id": "c702eec2-92d4-11e9-84b8-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000136",
+      "original_file_name": "animals/0000/0095.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0196.jpg"
+    },
+    {
+      "image_id": "c702eec4-92d4-11e9-a8a0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000137",
+      "original_file_name": "animals/0000/0096.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0197.jpg"
+    },
+    {
+      "image_id": "c70315d0-92d4-11e9-89e0-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000138",
+      "original_file_name": "animals/0000/0097.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0198.jpg"
+    },
+    {
+      "image_id": "c70315d2-92d4-11e9-a739-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000139",
+      "original_file_name": "animals/0000/0098.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0199.jpg"
+    },
+    {
+      "image_id": "c70315d4-92d4-11e9-845d-000d3a74c7de",
+      "original_wcs_id": "bol-001-d0015-i000140",
+      "original_file_name": "animals/0000/0099.jpg",
+      "category": "mitu tuberosum",
+      "ground_truth": "non_blank",
+      "local_path": "data/raw/blank_validation/image_0200.jpg"
+    }
+  ]
+}

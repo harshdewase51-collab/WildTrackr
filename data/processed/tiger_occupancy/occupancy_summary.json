@@ -1,0 +1,17 @@
+{
+  "total_sightings": 100,
+  "candidates_analysed": 10,
+  "candidates_with_gps": 0,
+  "candidates_without_gps": 10,
+  "total_valid_spatial_points": 0,
+  "centroids_generated": 0,
+  "areas_generated": 0,
+  "areas_not_estimable": 10,
+  "spatial_overlaps": 0,
+  "map_files": 1,
+  "status": "SPATIAL_DATA_LIMITED",
+  "unidentified_sightings": 88,
+  "limitations": [
+    "GPS coordinates are not available in the original WCS camera trap metadata. Occupied area and activity centroids cannot be calculated."
+  ]
+}

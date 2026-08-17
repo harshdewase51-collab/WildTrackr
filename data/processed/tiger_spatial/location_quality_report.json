@@ -1,0 +1,296 @@
+{
+  "total_stations": 48,
+  "stations_with_gps": 0,
+  "stations_without_gps": 48,
+  "coordinate_conflicts": 0,
+  "stations": [
+    {
+      "station_id": "STATION_1705",
+      "sightings_count": 2,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1709",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1729",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1750",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1754",
+      "sightings_count": 4,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1789",
+      "sightings_count": 3,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1815",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1829",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1862",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1885",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1891",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1893",
+      "sightings_count": 3,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1905",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1932",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1940",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_1966",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2001",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2008",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2059",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2071",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2159",
+      "sightings_count": 3,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2161",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2187",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2211",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2212",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2215",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2224",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2225",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2247",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2248",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2253",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2278",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2289",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2363",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2364",
+      "sightings_count": 5,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2396",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2399",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2409",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2425",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2437",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2535",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2839",
+      "sightings_count": 6,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2840",
+      "sightings_count": 10,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2841",
+      "sightings_count": 6,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2842",
+      "sightings_count": 6,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2846",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_2847",
+      "sightings_count": 15,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    },
+    {
+      "station_id": "STATION_550",
+      "sightings_count": 1,
+      "gps_status": "NOT_AVAILABLE",
+      "coordinates": []
+    }
+  ]
+}

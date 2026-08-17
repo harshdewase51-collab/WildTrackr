@@ -1,0 +1,23 @@
+[
+  {
+    "image": "image_0076.jpg",
+    "candidate_image": "image_0078.jpg",
+    "cosine_similarity": 0.7651,
+    "euclidean_distance": 7.9666,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "image": "image_0014.jpg",
+    "candidate_image": "image_0016.jpg",
+    "cosine_similarity": 0.7622,
+    "euclidean_distance": 6.8874,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "image": "image_0014.jpg",
+    "candidate_image": "image_0030.jpg",
+    "cosine_similarity": 0.6773,
+    "euclidean_distance": 6.8581,
+    "review_status": "PENDING_REVIEW"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "total_candidate_records": 98,
+  "candidate_groups_imported": 10,
+  "isolated_candidates": 88,
+  "linked_images": 100,
+  "feature_linked_images": 12,
+  "pending_reviews": 3,
+  "confirmed_individuals": 0,
+  "gps_available": 0,
+  "gps_unavailable": 100,
+  "station_linked_records": 100,
+  "timestamp_linked_records": 99,
+  "database_type": "PostgreSQL (Prisma Architected)",
+  "processing_time": 0.2915,
+  "rerun_result": "PASS",
+  "duplicate_count": 0,
+  "known_limitations": [
+    "No individual identity ground truth is currently available. Therefore candidate groups represent similarity-based hypotheses, not confirmed individual tiger identities."
+  ]
+}

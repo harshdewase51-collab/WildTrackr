@@ -1,0 +1,162 @@
+[
+  {
+    "candidate_id": "CANDIDATE_001",
+    "first_seen": "1999-08-26 13:12:00",
+    "last_seen": "1999-08-26 13:12:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_1815": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_1815": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_002",
+    "first_seen": null,
+    "last_seen": null,
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_1829": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_1829": 1
+    },
+    "timestamp_coverage": 0.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_003",
+    "first_seen": "2000-01-10 06:14:00",
+    "last_seen": "2000-01-10 06:14:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_1862": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_1862": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_004",
+    "first_seen": "2002-09-04 11:32:00",
+    "last_seen": "2002-09-04 11:32:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2159": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2159": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_005",
+    "first_seen": "2003-03-11 21:28:00",
+    "last_seen": "2003-03-11 21:28:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2225": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2225": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_006",
+    "first_seen": "2003-06-03 10:04:00",
+    "last_seen": "2003-06-03 10:04:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2247": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2247": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_007",
+    "first_seen": "2003-07-05 08:58:00",
+    "last_seen": "2003-07-05 08:58:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2278": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2278": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_008",
+    "first_seen": "2004-09-24 10:10:00",
+    "last_seen": "2004-09-24 10:10:00",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2425": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2425": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_009",
+    "first_seen": "2010-04-03 18:12:58",
+    "last_seen": "2010-04-03 18:13:04",
+    "total_sightings": 3,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2841": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2841": 3
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  },
+  {
+    "candidate_id": "CANDIDATE_010",
+    "first_seen": "2010-04-16 13:10:55",
+    "last_seen": "2010-04-16 13:10:55",
+    "total_sightings": 1,
+    "unique_stations": 1,
+    "station_frequency": {
+      "STATION_2842": 1.0
+    },
+    "observation_count_by_station": {
+      "STATION_2842": 1
+    },
+    "timestamp_coverage": 1.0,
+    "gps_availability": "NOT_AVAILABLE",
+    "spatial_status": "SPATIAL_DATA_LIMITED"
+  }
+]

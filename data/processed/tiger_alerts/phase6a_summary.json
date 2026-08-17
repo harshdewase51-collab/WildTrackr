@@ -1,0 +1,10 @@
+{
+  "candidate_count": 10,
+  "sighting_count": 100,
+  "station_count": 48,
+  "potential_absence": 7,
+  "station_changes": 37,
+  "data_quality_changes": 1,
+  "gps_not_evaluable": 41,
+  "status": "PASS"
+}

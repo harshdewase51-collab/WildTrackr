@@ -1,0 +1,159 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model ProcessingRun {
+  id          Int      @id @default(autoincrement())
+  runId       String   @unique
+  startedAt   DateTime @default(now())
+  status      String
+  source      String?
+
+  images      Image[]
+}
+
+model CameraStation {
+  id          Int      @id @default(autoincrement())
+  stationId   String   @unique
+  countryCode String?
+  location    String?
+
+  images      Image[]
+}
+
+model Image {
+  id             Int      @id @default(autoincrement())
+  wcsImageId     String     @unique
+  fileName       String
+  localPath      String
+  datetime       DateTime?
+  width          Int?
+  height         Int?
+  status         String
+  source         String
+ 
+
+  processingRunId Int?
+  processingRun   ProcessingRun? @relation(fields: [processingRunId], references: [id])
+
+  cameraStationId Int?
+  cameraStation   CameraStation? @relation(fields: [cameraStationId], references: [id])
+
+  captures        Capture[]
+  reviews          Review[]
+}
+
+model Tiger {
+  id          Int      @id @default(autoincrement())
+  wcsCategory String?
+  species     String
+  captures    Capture[]
+}
+
+model Capture {
+  id       Int      @id @default(autoincrement())
+  imageId  Int
+  tigerId  Int
+
+  image    Image @relation(fields: [imageId], references: [id])
+  tiger    Tiger @relation(fields: [tigerId], references: [id])
+}
+
+model Review {
+  id        Int      @id @default(autoincrement())
+  imageId   Int
+  reviewer  String?
+  decision  String
+  notes     String?
+  createdAt DateTime @default(now())
+
+  image Image @relation(fields: [imageId], references: [id])
+}
+
+model SurveyEffort {
+  id          Int      @id @default(autoincrement())
+  stationId   String
+  startTime   DateTime?
+  endTime     DateTime?
+  description String?
+}
+
+model Alert {
+  id        Int      @id @default(autoincrement())
+  type      String
+  message   String
+  createdAt DateTime @default(now())
+  status    String
+}
+
+model TigerCandidate {
+  id           Int           @id @default(autoincrement())
+  displayId    String        @unique
+  status       String
+  confidence   Float?
+  source       String?
+  reviewStatus String?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  sightings    Sighting[]
+  auditRecords AuditRecord[]
+}
+
+model Sighting {
+  id             Int               @id @default(autoincrement())
+  wcsImageId     String            @unique
+  fileName       String
+  localPath      String
+  datetime       DateTime?
+  stationId      String?
+  location       String?
+  gpsStatus      String
+  latitude       Float?
+  longitude      Float?
+  source         String?
+  confidence     Float?
+  reviewStatus   String?
+  candidateId    Int?
+  candidate      TigerCandidate?   @relation(fields: [candidateId], references: [id])
+  feature        FeatureReference?
+  auditRecords   AuditRecord[]
+}
+
+model FeatureReference {
+  id               Int      @id @default(autoincrement())
+  sightingId       Int      @unique
+  sighting         Sighting @relation(fields: [sightingId], references: [id])
+  flankCandidate   String
+  featureVersion   String
+  featureDimension Int
+  vectorRef        String
+}
+
+model AuditRecord {
+  id             Int             @id @default(autoincrement())
+  action         String
+  candidateId    Int?
+  candidate      TigerCandidate? @relation(fields: [candidateId], references: [id])
+  sightingId     Int?
+  sighting       Sighting?       @relation(fields: [sightingId], references: [id])
+  previousStatus String?
+  newStatus      String?
+  reviewer       String?
+  reason         String?
+  timestamp      DateTime        @default(now())
+}
+
+model SimilarityEvidence {
+  id                Int    @id @default(autoincrement())
+  imageA            String
+  imageB            String
+  cosineSimilarity  Float
+  euclideanDistance Float
+  status            String
+}

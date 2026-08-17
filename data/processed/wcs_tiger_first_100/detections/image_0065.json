@@ -1,0 +1,36 @@
+{
+  "image": "image_0065.jpg",
+  "detected": true,
+  "confidence": 0.2196,
+  "bbox": {
+    "x": 2,
+    "y": 386,
+    "width": 575,
+    "height": 752
+  },
+  "model": "YOLOv5n ONNX",
+  "method": "OpenCV DNN Inference",
+  "status": "REVIEW_REQUIRED",
+  "processing_time_seconds": 0.0428,
+  "tiger_crop_quality": {
+    "width": 575,
+    "height": 752,
+    "aspect_ratio": 0.7646,
+    "brightness": 64.9753,
+    "contrast": 38.7683,
+    "sharpness": 225.1808,
+    "quality_status": "QUALITY_OK",
+    "file_size": 190531
+  },
+  "flank_candidate_quality": {
+    "width": 461,
+    "height": 602,
+    "aspect_ratio": 0.7658,
+    "brightness": 63.0548,
+    "contrast": 31.6423,
+    "sharpness": 194.7977,
+    "quality_status": "QUALITY_OK",
+    "file_size": 119491,
+    "crop_rule": "center_crop: center 80% width and 80% height of the tiger bounding box"
+  }
+}

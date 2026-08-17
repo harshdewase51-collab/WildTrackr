@@ -1,0 +1,13 @@
+{
+  "total_sightings": 100,
+  "ready_feature_images": 12,
+  "not_available_images": 88,
+  "candidate_individuals": 10,
+  "unidentified_sightings": 88,
+  "confirmed_individuals": 0,
+  "pending_review_records": 3,
+  "orphan_sightings": 0,
+  "orphan_feature_references": 0,
+  "duplicate_candidates": 0,
+  "duplicate_images": 0
+}

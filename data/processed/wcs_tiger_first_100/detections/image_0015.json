@@ -1,0 +1,12 @@
+{
+  "image": "image_0015.jpg",
+  "detected": false,
+  "confidence": 0.0,
+  "bbox": null,
+  "model": "YOLOv5n ONNX",
+  "method": "OpenCV DNN Inference",
+  "status": "NOT_DETECTED",
+  "processing_time_seconds": 0.0445,
+  "tiger_crop_quality": null,
+  "flank_candidate_quality": null
+}

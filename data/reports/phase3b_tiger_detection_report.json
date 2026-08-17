@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "source_images": 100,
+    "detections": 12,
+    "not_detected": 88,
+    "review_required": 3,
+    "tiger_crops": 12,
+    "flank_candidates": 12,
+    "quality_ok": 14,
+    "quality_review_required": 10
+  },
+  "detection_confidence_statistics": {
+    "min_confidence": 0.1822,
+    "max_confidence": 0.8654,
+    "average_confidence": 0.5384,
+    "confidence_threshold": 0.15
+  },
+  "performance": {
+    "processing_time": 2.4911,
+    "average_time_per_image": 0.0249
+  },
+  "model_details": {
+    "model_path": "runs/pose/runs/phase3b/tiger_pose/weights/best.pt",
+    "model_task": "pose",
+    "model_class": "tiger",
+    "extraction_method": "Keypoint-based body bounding box with fallback center crop",
+    "limitations": [
+      "Keypoint visibilities depend heavily on body orientation.",
+      "Fallback center crop may contain head/tail in highly compressed or atypical poses.",
+      "Night vision image quality affects sharpness and contrast metrics."
+    ],
+    "notes": "The WCS metadata provides image-level tiger labels rather than bounding-box ground truth, so bounding-box accuracy was not calculated."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "total_images": 20,
+    "valid_images": 20,
+    "blank_images": 0,
+    "invalid_images": 0
+  },
+  "thresholds": {
+    "minimum_std": 8.0,
+    "minimum_edge_density": 0.001
+  },
+  "results": [
+    {
+      "file": "animals\\0036\\0353.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 30.7854,
+      "edge_density": 0.05863
+    },
+    {
+      "file": "animals\\0325\\0406.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 27.9648,
+      "edge_density": 0.0
+    },
+    {
+      "file": "animals\\0325\\0407.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 28.4928,
+      "edge_density": 0.0
+    },
+    {
+      "file": "animals\\0325\\0515.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 30.7096,
+      "edge_density": 0.030569
+    },
+    {
+      "file": "animals\\0325\\0776.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 38.9048,
+      "edge_density": 0.000417
+    },
+    {
+      "file": "animals\\0325\\1183.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 30.3934,
+      "edge_density": 0.0
+    },
+    {
+      "file": "animals\\0325\\1224.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 44.2887,
+      "edge_density": 0.0
+    },
+    {
+      "file": "animals\\0325\\1348.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 62.1202,
+      "edge_density": 0.004472
+    },
+    {
+      "file": "animals\\0325\\1354.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 33.8093,
+      "edge_density": 0.032571
+    },
+    {
+      "file": "animals\\0325\\1355.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 33.9038,
+      "edge_density": 0.035441
+    },
+    {
+      "file": "animals\\0325\\1557.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 41.6037,
+      "edge_density": 0.013359
+    },
+    {
+      "file": "animals\\0325\\1558.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 43.6421,
+      "edge_density": 0.030908
+    },
+    {
+      "file": "animals\\0325\\1586.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 34.7476,
+      "edge_density": 0.045889
+    },
+    {
+      "file": "animals\\0325\\1937.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 40.7461,
+      "edge_density": 0.179424
+    },
+    {
+      "file": "animals\\0326\\0176.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 87.0653,
+      "edge_density": 0.00898
+    },
+    {
+      "file": "animals\\0326\\0690.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 42.9903,
+      "edge_density": 0.110732
+    },
+    {
+      "file": "animals\\0326\\0930.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 53.7614,
+      "edge_density": 0.105808
+    },
+    {
+      "file": "animals\\0326\\1079.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 48.2233,
+      "edge_density": 0.190301
+    },
+    {
+      "file": "animals\\0326\\1093.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 36.4092,
+      "edge_density": 0.01114
+    },
+    {
+      "file": "animals\\0326\\1095.jpg",
+      "status": "valid",
+      "reason": "content_detected",
+      "std": 39.7299,
+      "edge_density": 0.050285
+    }
+  ]
+}

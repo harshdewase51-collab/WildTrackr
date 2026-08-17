@@ -1,0 +1,26 @@
+{
+  "total_source_images": 100,
+  "flank_candidates_available": 12,
+  "feature_vectors_generated": 12,
+  "unavailable": 88,
+  "invalid": 0,
+  "feature_dimension": 98,
+  "feature_version": "3C_v1",
+  "preprocessing_method": "Grayscale conversion and resized to 128x128",
+  "feature_methods": [
+    "Global intensity statistics (mean, std dev, 5 percentiles)",
+    "Global edge density (Canny threshold 50/150)",
+    "Sobel gradient magnitude statistics and orientation histogram (8 bins)",
+    "Local Binary Pattern texture histogram (32 bins)",
+    "Spatial grid partition (2x2 grid) per-block features"
+  ],
+  "normalization_method": "Column-wise standard scaling across READY batch",
+  "processing_time": 0.8077,
+  "average_processing_time": 0.0081,
+  "similarity_metric": "Cosine similarity and Euclidean distance",
+  "deterministic_rerun_result": "PASS",
+  "known_limitations": [
+    "The WCS metadata provides image-level tiger labels rather than bounding-box ground truth, so bounding-box accuracy was not calculated.",
+    "Individual tiger identification was NOT performed in Phase 3C because individual identity ground-truth labels are unavailable. The generated stripe feature vectors are intended as similarity-ready representations for the later matching stage."
+  ]
+}

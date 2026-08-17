@@ -1,0 +1,13 @@
+{
+  "total_alerts": 45,
+  "prolonged_absence": 7,
+  "new_station": 0,
+  "station_reappearance": 0,
+  "station_observation_drop": 0,
+  "data_quality_change": 38,
+  "centroid_shift": "NOT_EVALUABLE",
+  "range_shift": "NOT_EVALUABLE",
+  "buffer_edge_movement": "NOT_EVALUABLE",
+  "review_required": 7,
+  "new_alerts": 38
+}

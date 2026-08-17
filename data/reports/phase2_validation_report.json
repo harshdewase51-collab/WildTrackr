@@ -1,0 +1,24 @@
+{
+  "dataset_size": 200,
+  "blank_count": 100,
+  "non_blank_count": 100,
+  "confidence_threshold": 0.65,
+  "detector_method": "Rule-based Visual Triage (incorporating std, edge_density, brightness, and entropy)",
+  "metrics": {
+    "TP": 85,
+    "TN": 93,
+    "FP": 0,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "accuracy": 1.0,
+    "false_negative_rate": 0.0,
+    "uncertain_count": 22,
+    "invalid_count": 0
+  },
+  "known_limitations": [
+    "Rule-based classification can show high uncertainty on images with heavy lighting gradients, shadows, or lens flare.",
+    "Lack of spatial semantic understanding may lead to false positives on complex static background textures."
+  ]
+}

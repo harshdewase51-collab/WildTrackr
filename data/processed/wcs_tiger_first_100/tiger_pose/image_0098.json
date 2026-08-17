@@ -1,0 +1,11 @@
+{
+  "source_image": "image_0098.jpg",
+  "detected": false,
+  "confidence": 0.0,
+  "bbox": null,
+  "keypoints": null,
+  "model_path": "c:\\Users\\harsh\\OneDrive\\Documents\\WildTrackr Nagpur\\runs\\pose\\runs\\phase3b\\tiger_pose\\weights\\best.pt",
+  "model_class": "tiger",
+  "status": "NOT_DETECTED",
+  "processing_time_seconds": 0.0952
+}

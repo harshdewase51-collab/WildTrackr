@@ -1,0 +1,491 @@
+[
+  {
+    "candidate_id": "CANDIDATE_001",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3e1850b3-92d5-11e9-8eae-000d3a74c7de",
+        "filename": "animals/0325/1937.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0014.jpg",
+        "datetime": "1999-08-26 13:12:00",
+        "station_id": "STATION_1815",
+        "location": "1815",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0014.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "REVIEW_QUEUED",
+        "reason": "Queued borderline similarity match with image_0016.jpg",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "REVIEW_QUEUED",
+        "reason": "Queued borderline similarity match with image_0030.jpg",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_002",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3e239bd8-92d5-11e9-ac42-000d3a74c7de",
+        "filename": "animals/0326/0176.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0015.jpg",
+        "datetime": null,
+        "station_id": "STATION_1829",
+        "location": "1829",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0015.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_003",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3e3af405-92d5-11e9-9be7-000d3a74c7de",
+        "filename": "animals/0326/0690.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0016.jpg",
+        "datetime": "2000-01-10 06:14:00",
+        "station_id": "STATION_1862",
+        "location": "1862",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0016.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_004",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3f0967f2-92d5-11e9-85e6-000d3a74c7de",
+        "filename": "animals/0328/1191.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0030.jpg",
+        "datetime": "2002-09-04 11:32:00",
+        "station_id": "STATION_2159",
+        "location": "2159",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0030.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_005",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3f215c67-92d5-11e9-93c9-000d3a74c7de",
+        "filename": "animals/0328/1726.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0039.jpg",
+        "datetime": "2003-03-11 21:28:00",
+        "station_id": "STATION_2225",
+        "location": "2225",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0039.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_006",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3f2e7be6-92d5-11e9-b549-000d3a74c7de",
+        "filename": "animals/0328/1969.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0040.jpg",
+        "datetime": "2003-06-03 10:04:00",
+        "station_id": "STATION_2247",
+        "location": "2247",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0040.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_007",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3f429fee-92d5-11e9-a4ee-000d3a74c7de",
+        "filename": "animals/0329/0397.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0043.jpg",
+        "datetime": "2003-07-05 08:58:00",
+        "station_id": "STATION_2278",
+        "location": "2278",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0043.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_008",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "3f91835c-92d5-11e9-9b59-000d3a74c7de",
+        "filename": "animals/0330/0118.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0054.jpg",
+        "datetime": "2004-09-24 10:10:00",
+        "station_id": "STATION_2425",
+        "location": "2425",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0054.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_009",
+    "status": "CANDIDATE",
+    "confidence": 0.8592,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "59171752-92d5-11e9-8be6-000d3a74c7de",
+        "filename": "animals/0400/0837.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0076.jpg",
+        "datetime": "2010-04-03 18:12:58",
+        "station_id": "STATION_2841",
+        "location": "2841",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0076.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      },
+      {
+        "wcs_image_id": "59171754-92d5-11e9-ae8e-000d3a74c7de",
+        "filename": "animals/0400/0838.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0077.jpg",
+        "datetime": "2010-04-03 18:13:01",
+        "station_id": "STATION_2841",
+        "location": "2841",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0077.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      },
+      {
+        "wcs_image_id": "59171756-92d5-11e9-bd15-000d3a74c7de",
+        "filename": "animals/0400/0839.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0078.jpg",
+        "datetime": "2010-04-03 18:13:04",
+        "station_id": "STATION_2841",
+        "location": "2841",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0078.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "Linked during initial seeding",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "Linked during initial seeding",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "Linked during initial seeding",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "REVIEW_QUEUED",
+        "reason": "Queued borderline similarity match with image_0078.jpg",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_010",
+    "status": "CANDIDATE",
+    "confidence": 1.0,
+    "review_status": "PENDING_REVIEW",
+    "linked_images": [
+      {
+        "wcs_image_id": "59256f2e-92d5-11e9-8075-000d3a74c7de",
+        "filename": "animals/0400/1163.jpg",
+        "local_path": "data/raw/wcs_tiger_first_100/image_0084.jpg",
+        "datetime": "2010-04-16 13:10:55",
+        "station_id": "STATION_2842",
+        "location": "2842",
+        "gps_status": "NOT_AVAILABLE",
+        "latitude": null,
+        "longitude": null,
+        "feature_reference": {
+          "flankCandidate": "data/processed/wcs_tiger_first_100/flanks/image_0084.jpg",
+          "featureVersion": "3C_v1",
+          "featureDimension": 98,
+          "vectorRef": "data/processed/wcs_tiger_first_100/features/stripe_feature_matrix.json"
+        }
+      }
+    ],
+    "audit_trail": [
+      {
+        "action": "CANDIDATE_CREATED",
+        "reason": "Imported from Phase 3D candidate groups",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "IMAGE_LINKED",
+        "reason": "NO_HIGH_SIMILARITY_MATCH_IN_CURRENT_FEATURE_SET",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      },
+      {
+        "action": "FEATURE_LINKED",
+        "reason": "Stripe feature vector registered",
+        "timestamp": "2026-08-17 16:09:05.327988"
+      }
+    ]
+  }
+]

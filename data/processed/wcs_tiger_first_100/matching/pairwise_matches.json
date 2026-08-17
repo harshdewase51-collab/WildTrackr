@@ -1,0 +1,464 @@
+[
+  {
+    "image_a": "image_0076.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": 0.9187,
+    "euclidean_distance": 4.6982,
+    "similarity_status": "HIGH_SIMILARITY_CANDIDATE"
+  },
+  {
+    "image_a": "image_0077.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": 0.8938,
+    "euclidean_distance": 5.1589,
+    "similarity_status": "HIGH_SIMILARITY_CANDIDATE"
+  },
+  {
+    "image_a": "image_0076.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": 0.7651,
+    "euclidean_distance": 7.9666,
+    "similarity_status": "REVIEW_REQUIRED"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0016.jpg",
+    "cosine_similarity": 0.7622,
+    "euclidean_distance": 6.8874,
+    "similarity_status": "REVIEW_REQUIRED"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0030.jpg",
+    "cosine_similarity": 0.6773,
+    "euclidean_distance": 6.8581,
+    "similarity_status": "REVIEW_REQUIRED"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": 0.59,
+    "euclidean_distance": 8.5051,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": 0.4481,
+    "euclidean_distance": 8.3638,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0030.jpg",
+    "cosine_similarity": 0.4396,
+    "euclidean_distance": 10.0035,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": 0.4015,
+    "euclidean_distance": 11.9921,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": 0.3906,
+    "euclidean_distance": 7.8469,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0054.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": 0.3625,
+    "euclidean_distance": 9.13,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": 0.3318,
+    "euclidean_distance": 10.0441,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0043.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": 0.2791,
+    "euclidean_distance": 7.4384,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": 0.257,
+    "euclidean_distance": 10.7192,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": 0.2151,
+    "euclidean_distance": 8.9794,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0015.jpg",
+    "cosine_similarity": 0.191,
+    "euclidean_distance": 13.7403,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0039.jpg",
+    "cosine_similarity": 0.1665,
+    "euclidean_distance": 11.166,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": 0.1389,
+    "euclidean_distance": 10.1305,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0030.jpg",
+    "cosine_similarity": 0.1248,
+    "euclidean_distance": 13.7087,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0039.jpg",
+    "cosine_similarity": 0.1079,
+    "euclidean_distance": 10.7953,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0039.jpg",
+    "cosine_similarity": 0.101,
+    "euclidean_distance": 12.7213,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": 0.0867,
+    "euclidean_distance": 15.8521,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0043.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": 0.0773,
+    "euclidean_distance": 10.8877,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0016.jpg",
+    "cosine_similarity": 0.0678,
+    "euclidean_distance": 15.5995,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": 0.056,
+    "euclidean_distance": 13.4592,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0039.jpg",
+    "cosine_similarity": 0.0434,
+    "euclidean_distance": 14.4773,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.047,
+    "euclidean_distance": 14.8017,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.0655,
+    "euclidean_distance": 16.9533,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.0662,
+    "euclidean_distance": 14.2498,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.0716,
+    "euclidean_distance": 17.5892,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0040.jpg",
+    "cosine_similarity": -0.0977,
+    "euclidean_distance": 15.1056,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0040.jpg",
+    "cosine_similarity": -0.1119,
+    "euclidean_distance": 18.1806,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.1122,
+    "euclidean_distance": 14.7375,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": -0.1267,
+    "euclidean_distance": 13.2631,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": -0.151,
+    "euclidean_distance": 13.9358,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": -0.1893,
+    "euclidean_distance": 14.7082,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0040.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.1919,
+    "euclidean_distance": 14.5751,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0076.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.2251,
+    "euclidean_distance": 14.5126,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.2372,
+    "euclidean_distance": 18.9816,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": -0.2463,
+    "euclidean_distance": 17.1511,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0054.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.2511,
+    "euclidean_distance": 16.883,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0078.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.2564,
+    "euclidean_distance": 14.1302,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0054.jpg",
+    "cosine_similarity": -0.2604,
+    "euclidean_distance": 15.8148,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.2758,
+    "euclidean_distance": 11.5321,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.2853,
+    "euclidean_distance": 18.6985,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0043.jpg",
+    "cosine_similarity": -0.2919,
+    "euclidean_distance": 11.7877,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0077.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.2923,
+    "euclidean_distance": 14.0888,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0040.jpg",
+    "cosine_similarity": -0.3525,
+    "euclidean_distance": 17.4748,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0054.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.3586,
+    "euclidean_distance": 17.0703,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.3834,
+    "euclidean_distance": 19.5878,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0054.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.3923,
+    "euclidean_distance": 17.0748,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0015.jpg",
+    "image_b": "image_0084.jpg",
+    "cosine_similarity": -0.3954,
+    "euclidean_distance": 15.6662,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0040.jpg",
+    "cosine_similarity": -0.4038,
+    "euclidean_distance": 19.0149,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0039.jpg",
+    "image_b": "image_0040.jpg",
+    "cosine_similarity": -0.4083,
+    "euclidean_distance": 17.2597,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0043.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.4415,
+    "euclidean_distance": 15.188,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0043.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.4662,
+    "euclidean_distance": 15.0852,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.5288,
+    "euclidean_distance": 19.0931,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0043.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.5469,
+    "euclidean_distance": 16.231,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.5793,
+    "euclidean_distance": 19.1942,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0016.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.6799,
+    "euclidean_distance": 20.5567,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.6921,
+    "euclidean_distance": 18.6937,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.7066,
+    "euclidean_distance": 19.3274,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0014.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.7086,
+    "euclidean_distance": 18.5624,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0076.jpg",
+    "cosine_similarity": -0.7416,
+    "euclidean_distance": 18.5056,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0078.jpg",
+    "cosine_similarity": -0.7883,
+    "euclidean_distance": 18.1729,
+    "similarity_status": "LOW_SIMILARITY"
+  },
+  {
+    "image_a": "image_0030.jpg",
+    "image_b": "image_0077.jpg",
+    "cosine_similarity": -0.8093,
+    "euclidean_distance": 18.0483,
+    "similarity_status": "LOW_SIMILARITY"
+  }
+]

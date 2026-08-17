@@ -1,0 +1,105 @@
+[
+  {
+    "candidate_id": "CANDIDATE_001",
+    "first_seen": "1999-08-26 13:12:00",
+    "last_seen": "1999-08-26 13:12:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "1999-08-26 13:12:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_002",
+    "first_seen": null,
+    "last_seen": null,
+    "total_sightings": 1,
+    "observation_dates": [],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_003",
+    "first_seen": "2000-01-10 06:14:00",
+    "last_seen": "2000-01-10 06:14:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2000-01-10 06:14:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_004",
+    "first_seen": "2002-09-04 11:32:00",
+    "last_seen": "2002-09-04 11:32:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2002-09-04 11:32:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_005",
+    "first_seen": "2003-03-11 21:28:00",
+    "last_seen": "2003-03-11 21:28:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2003-03-11 21:28:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_006",
+    "first_seen": "2003-06-03 10:04:00",
+    "last_seen": "2003-06-03 10:04:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2003-06-03 10:04:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_007",
+    "first_seen": "2003-07-05 08:58:00",
+    "last_seen": "2003-07-05 08:58:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2003-07-05 08:58:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_008",
+    "first_seen": "2004-09-24 10:10:00",
+    "last_seen": "2004-09-24 10:10:00",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2004-09-24 10:10:00"
+    ],
+    "observation_intervals": []
+  },
+  {
+    "candidate_id": "CANDIDATE_009",
+    "first_seen": "2010-04-03 18:12:58",
+    "last_seen": "2010-04-03 18:13:04",
+    "total_sightings": 3,
+    "observation_dates": [
+      "2010-04-03 18:12:58",
+      "2010-04-03 18:13:01",
+      "2010-04-03 18:13:04"
+    ],
+    "observation_intervals": [
+      0,
+      0
+    ]
+  },
+  {
+    "candidate_id": "CANDIDATE_010",
+    "first_seen": "2010-04-16 13:10:55",
+    "last_seen": "2010-04-16 13:10:55",
+    "total_sightings": 1,
+    "observation_dates": [
+      "2010-04-16 13:10:55"
+    ],
+    "observation_intervals": []
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "source_image": "image_0014.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0016.jpg",
+        "cosine_similarity": 0.7622,
+        "euclidean_distance": 6.8874,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.6773,
+        "euclidean_distance": 6.8581,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0043.jpg",
+        "cosine_similarity": 0.4481,
+        "euclidean_distance": 8.3638,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0015.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0014.jpg",
+        "cosine_similarity": 0.191,
+        "euclidean_distance": 13.7403,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.1248,
+        "euclidean_distance": 13.7087,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0016.jpg",
+        "cosine_similarity": 0.0678,
+        "euclidean_distance": 15.5995,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0016.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0014.jpg",
+        "cosine_similarity": 0.7622,
+        "euclidean_distance": 6.8874,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0043.jpg",
+        "cosine_similarity": 0.59,
+        "euclidean_distance": 8.5051,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.4396,
+        "euclidean_distance": 10.0035,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0030.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0014.jpg",
+        "cosine_similarity": 0.6773,
+        "euclidean_distance": 6.8581,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0016.jpg",
+        "cosine_similarity": 0.4396,
+        "euclidean_distance": 10.0035,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0084.jpg",
+        "cosine_similarity": 0.3906,
+        "euclidean_distance": 7.8469,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0039.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0014.jpg",
+        "cosine_similarity": 0.1665,
+        "euclidean_distance": 11.166,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.1079,
+        "euclidean_distance": 10.7953,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0016.jpg",
+        "cosine_similarity": 0.101,
+        "euclidean_distance": 12.7213,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0040.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0054.jpg",
+        "cosine_similarity": 0.4015,
+        "euclidean_distance": 11.9921,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0078.jpg",
+        "cosine_similarity": 0.0867,
+        "euclidean_distance": 15.8521,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0077.jpg",
+        "cosine_similarity": -0.0655,
+        "euclidean_distance": 16.9533,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0043.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0016.jpg",
+        "cosine_similarity": 0.59,
+        "euclidean_distance": 8.5051,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0014.jpg",
+        "cosine_similarity": 0.4481,
+        "euclidean_distance": 8.3638,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0084.jpg",
+        "cosine_similarity": 0.2791,
+        "euclidean_distance": 7.4384,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0054.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0040.jpg",
+        "cosine_similarity": 0.4015,
+        "euclidean_distance": 11.9921,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0084.jpg",
+        "cosine_similarity": 0.3625,
+        "euclidean_distance": 9.13,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.3318,
+        "euclidean_distance": 10.0441,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0076.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0077.jpg",
+        "cosine_similarity": 0.9187,
+        "euclidean_distance": 4.6982,
+        "status": "HIGH_SIMILARITY_CANDIDATE"
+      },
+      {
+        "candidate_image": "image_0078.jpg",
+        "cosine_similarity": 0.7651,
+        "euclidean_distance": 7.9666,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0039.jpg",
+        "cosine_similarity": -0.047,
+        "euclidean_distance": 14.8017,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0077.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0076.jpg",
+        "cosine_similarity": 0.9187,
+        "euclidean_distance": 4.6982,
+        "status": "HIGH_SIMILARITY_CANDIDATE"
+      },
+      {
+        "candidate_image": "image_0078.jpg",
+        "cosine_similarity": 0.8938,
+        "euclidean_distance": 5.1589,
+        "status": "HIGH_SIMILARITY_CANDIDATE"
+      },
+      {
+        "candidate_image": "image_0040.jpg",
+        "cosine_similarity": -0.0655,
+        "euclidean_distance": 16.9533,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0078.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0077.jpg",
+        "cosine_similarity": 0.8938,
+        "euclidean_distance": 5.1589,
+        "status": "HIGH_SIMILARITY_CANDIDATE"
+      },
+      {
+        "candidate_image": "image_0076.jpg",
+        "cosine_similarity": 0.7651,
+        "euclidean_distance": 7.9666,
+        "status": "REVIEW_REQUIRED"
+      },
+      {
+        "candidate_image": "image_0040.jpg",
+        "cosine_similarity": 0.0867,
+        "euclidean_distance": 15.8521,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  },
+  {
+    "source_image": "image_0084.jpg",
+    "top_matches": [
+      {
+        "candidate_image": "image_0030.jpg",
+        "cosine_similarity": 0.3906,
+        "euclidean_distance": 7.8469,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0054.jpg",
+        "cosine_similarity": 0.3625,
+        "euclidean_distance": 9.13,
+        "status": "LOW_SIMILARITY"
+      },
+      {
+        "candidate_image": "image_0043.jpg",
+        "cosine_similarity": 0.2791,
+        "euclidean_distance": 7.4384,
+        "status": "LOW_SIMILARITY"
+      }
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "candidate_group_id": "Candidate_Group_001",
+    "images": [
+      "image_0014.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_002",
+    "images": [
+      "image_0015.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_003",
+    "images": [
+      "image_0016.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_004",
+    "images": [
+      "image_0030.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_005",
+    "images": [
+      "image_0039.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_006",
+    "images": [
+      "image_0040.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_007",
+    "images": [
+      "image_0043.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_008",
+    "images": [
+      "image_0054.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_009",
+    "images": [
+      "image_0076.jpg",
+      "image_0077.jpg",
+      "image_0078.jpg"
+    ],
+    "pairwise_similarities": [
+      {
+        "image_a": "image_0076.jpg",
+        "image_b": "image_0077.jpg",
+        "cosine_similarity": 0.9187,
+        "euclidean_distance": 4.6982
+      },
+      {
+        "image_a": "image_0076.jpg",
+        "image_b": "image_0078.jpg",
+        "cosine_similarity": 0.7651,
+        "euclidean_distance": 7.9666
+      },
+      {
+        "image_a": "image_0077.jpg",
+        "image_b": "image_0078.jpg",
+        "cosine_similarity": 0.8938,
+        "euclidean_distance": 5.1589
+      }
+    ],
+    "group_confidence": 0.8592,
+    "status": "CANDIDATE_MATCH"
+  },
+  {
+    "candidate_group_id": "Candidate_Group_010",
+    "images": [
+      "image_0084.jpg"
+    ],
+    "pairwise_similarities": [],
+    "group_confidence": 1.0,
+    "status": "NEW_INDIVIDUAL_CANDIDATE"
+  }
+]

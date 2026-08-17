@@ -1,0 +1,23 @@
+{
+  "images_processed": 100,
+  "match_candidates": 2,
+  "human_review_required": 4,
+  "no_sufficient_match": 6,
+  "feature_incompatible": 0,
+  "missing_flank": 88,
+  "confirmed_manual_matches": 1,
+  "rejected_matches": 1,
+  "new_candidates_created": 1,
+  "threshold_values": {
+    "high_similarity": 0.8,
+    "review_similarity": 0.6
+  },
+  "score_gap_threshold": 0.05,
+  "processing_time": 0.1429,
+  "average_processing_time": 0.0014,
+  "duplicate_count": 0,
+  "rerun_result": "PASS",
+  "known_limitations": [
+    "Individual identity ground-truth labels are currently unavailable. Therefore automatic identification performance cannot be claimed as scientifically validated accuracy. Automatic results are candidate matches requiring appropriate review/confirmation."
+  ]
+}

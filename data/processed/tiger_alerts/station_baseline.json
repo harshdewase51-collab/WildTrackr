@@ -1,0 +1,178 @@
+[
+  {
+    "candidate_id": "CANDIDATE_001",
+    "stations_used": [
+      "STATION_1815"
+    ],
+    "station_frequency": {
+      "STATION_1815": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_1815": "1999-08-26 13:12:00"
+    },
+    "last_seen_at_station": {
+      "STATION_1815": "1999-08-26 13:12:00"
+    },
+    "observation_count_at_station": {
+      "STATION_1815": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_002",
+    "stations_used": [
+      "STATION_1829"
+    ],
+    "station_frequency": {
+      "STATION_1829": 1.0
+    },
+    "first_seen_at_station": {},
+    "last_seen_at_station": {},
+    "observation_count_at_station": {
+      "STATION_1829": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_003",
+    "stations_used": [
+      "STATION_1862"
+    ],
+    "station_frequency": {
+      "STATION_1862": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_1862": "2000-01-10 06:14:00"
+    },
+    "last_seen_at_station": {
+      "STATION_1862": "2000-01-10 06:14:00"
+    },
+    "observation_count_at_station": {
+      "STATION_1862": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_004",
+    "stations_used": [
+      "STATION_2159"
+    ],
+    "station_frequency": {
+      "STATION_2159": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2159": "2002-09-04 11:32:00"
+    },
+    "last_seen_at_station": {
+      "STATION_2159": "2002-09-04 11:32:00"
+    },
+    "observation_count_at_station": {
+      "STATION_2159": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_005",
+    "stations_used": [
+      "STATION_2225"
+    ],
+    "station_frequency": {
+      "STATION_2225": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2225": "2003-03-11 21:28:00"
+    },
+    "last_seen_at_station": {
+      "STATION_2225": "2003-03-11 21:28:00"
+    },
+    "observation_count_at_station": {
+      "STATION_2225": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_006",
+    "stations_used": [
+      "STATION_2247"
+    ],
+    "station_frequency": {
+      "STATION_2247": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2247": "2003-06-03 10:04:00"
+    },
+    "last_seen_at_station": {
+      "STATION_2247": "2003-06-03 10:04:00"
+    },
+    "observation_count_at_station": {
+      "STATION_2247": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_007",
+    "stations_used": [
+      "STATION_2278"
+    ],
+    "station_frequency": {
+      "STATION_2278": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2278": "2003-07-05 08:58:00"
+    },
+    "last_seen_at_station": {
+      "STATION_2278": "2003-07-05 08:58:00"
+    },
+    "observation_count_at_station": {
+      "STATION_2278": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_008",
+    "stations_used": [
+      "STATION_2425"
+    ],
+    "station_frequency": {
+      "STATION_2425": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2425": "2004-09-24 10:10:00"
+    },
+    "last_seen_at_station": {
+      "STATION_2425": "2004-09-24 10:10:00"
+    },
+    "observation_count_at_station": {
+      "STATION_2425": 1
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_009",
+    "stations_used": [
+      "STATION_2841"
+    ],
+    "station_frequency": {
+      "STATION_2841": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2841": "2010-04-03 18:12:58"
+    },
+    "last_seen_at_station": {
+      "STATION_2841": "2010-04-03 18:13:04"
+    },
+    "observation_count_at_station": {
+      "STATION_2841": 3
+    }
+  },
+  {
+    "candidate_id": "CANDIDATE_010",
+    "stations_used": [
+      "STATION_2842"
+    ],
+    "station_frequency": {
+      "STATION_2842": 1.0
+    },
+    "first_seen_at_station": {
+      "STATION_2842": "2010-04-16 13:10:55"
+    },
+    "last_seen_at_station": {
+      "STATION_2842": "2010-04-16 13:10:55"
+    },
+    "observation_count_at_station": {
+      "STATION_2842": 1
+    }
+  }
+]

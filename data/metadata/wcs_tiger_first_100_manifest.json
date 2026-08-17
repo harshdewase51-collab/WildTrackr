@@ -1,0 +1,2005 @@
+{
+  "count": 100,
+  "records": [
+    {
+      "image_id": "d432b35c-92d4-11e9-8a91-000d3a74c7de",
+      "wcs_id": "idn-002-d0111-i000839",
+      "file_name": "animals/0036/0353.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "d432b35d-92d4-11e9-a758-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "d432b35c-92d4-11e9-8a91-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-10-25 16:51:00.000",
+      "location": "550",
+      "width": 4045,
+      "height": 2712,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0001.jpg"
+    },
+    {
+      "image_id": "3dd3a6b1-92d5-11e9-ab75-000d3a74c7de",
+      "wcs_id": "idn-001-d0263-i000035",
+      "file_name": "animals/0325/0406.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dd3a6b2-92d5-11e9-a4da-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dd3a6b1-92d5-11e9-ab75-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1998-10-25 16:20:00.000",
+      "location": "1705",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0002.jpg"
+    },
+    {
+      "image_id": "3dd3a6b3-92d5-11e9-9565-000d3a74c7de",
+      "wcs_id": "idn-001-d0263-i000036",
+      "file_name": "animals/0325/0407.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dd3a6b4-92d5-11e9-8d9d-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dd3a6b3-92d5-11e9-9565-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1998-10-27 15:24:00.000",
+      "location": "1705",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0003.jpg"
+    },
+    {
+      "image_id": "3dd861a3-92d5-11e9-99bc-000d3a74c7de",
+      "wcs_id": "idn-001-d0256-i000145",
+      "file_name": "animals/0325/0515.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dd861a4-92d5-11e9-b03e-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dd861a3-92d5-11e9-99bc-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1998-10-24 14:42:00.000",
+      "location": "1709",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0004.jpg"
+    },
+    {
+      "image_id": "3de42151-92d5-11e9-8020-000d3a74c7de",
+      "wcs_id": "idn-001-d0150-i000458",
+      "file_name": "animals/0325/0776.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3de42152-92d5-11e9-bb9f-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3de42151-92d5-11e9-8020-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1998-11-20 07:40:00.000",
+      "location": "1729",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0005.jpg"
+    },
+    {
+      "image_id": "3df64a29-92d5-11e9-b9e4-000d3a74c7de",
+      "wcs_id": "idn-001-d0236-i000905",
+      "file_name": "animals/0325/1183.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3df64a2a-92d5-11e9-adb0-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3df64a29-92d5-11e9-b9e4-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-02-04 05:24:00.000",
+      "location": "1750",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0006.jpg"
+    },
+    {
+      "image_id": "3df81ede-92d5-11e9-a89d-000d3a74c7de",
+      "wcs_id": "idn-001-d0210-i000947",
+      "file_name": "animals/0325/1224.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3df81edf-92d5-11e9-a56f-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3df81ede-92d5-11e9-a89d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-01-25 00:00:00.000",
+      "location": "1754",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0007.jpg"
+    },
+    {
+      "image_id": "3dfdeb5e-92d5-11e9-a83a-000d3a74c7de",
+      "wcs_id": "idn-001-d0232-i001095",
+      "file_name": "animals/0325/1348.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dfdeb5f-92d5-11e9-99d9-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dfdeb5e-92d5-11e9-a83a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-01-25 17:30:00.000",
+      "location": "1754",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0008.jpg"
+    },
+    {
+      "image_id": "3dfe3917-92d5-11e9-b184-000d3a74c7de",
+      "wcs_id": "idn-001-d0232-i001101",
+      "file_name": "animals/0325/1354.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dfe3918-92d5-11e9-a646-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dfe3917-92d5-11e9-b184-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-01-29 11:00:00.000",
+      "location": "1754",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0009.jpg"
+    },
+    {
+      "image_id": "3dfe3919-92d5-11e9-910a-000d3a74c7de",
+      "wcs_id": "idn-001-d0232-i001102",
+      "file_name": "animals/0325/1355.jpg",
+      "annotation_information": {
+        "count": 2,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3dfe391a-92d5-11e9-b69e-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3dfe3919-92d5-11e9-910a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-01-29 11:03:00.000",
+      "location": "1754",
+      "width": 1200,
+      "height": 800,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0010.jpg"
+    },
+    {
+      "image_id": "3e07399a-92d5-11e9-8766-000d3a74c7de",
+      "wcs_id": "idn-001-d0090-i001329",
+      "file_name": "animals/0325/1557.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e07399b-92d5-11e9-8e09-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e07399a-92d5-11e9-8766-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-03-05 10:45:00.000",
+      "location": "1789",
+      "width": 4027,
+      "height": 2702,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0011.jpg"
+    },
+    {
+      "image_id": "3e07399c-92d5-11e9-9669-000d3a74c7de",
+      "wcs_id": "idn-001-d0090-i001330",
+      "file_name": "animals/0325/1558.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e07399d-92d5-11e9-82c7-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e07399c-92d5-11e9-9669-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-03-05 10:46:00.000",
+      "location": "1789",
+      "width": 3903,
+      "height": 2720,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0012.jpg"
+    },
+    {
+      "image_id": "3e087228-92d5-11e9-9efa-000d3a74c7de",
+      "wcs_id": "idn-001-d0071-i001365",
+      "file_name": "animals/0325/1586.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e087229-92d5-11e9-8dcf-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e087228-92d5-11e9-9efa-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-03-05 10:44:00.000",
+      "location": "1789",
+      "width": 4044,
+      "height": 2746,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0013.jpg"
+    },
+    {
+      "image_id": "3e1850b3-92d5-11e9-8eae-000d3a74c7de",
+      "wcs_id": "idn-001-d0159-i001760",
+      "file_name": "animals/0325/1937.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e1850b4-92d5-11e9-9133-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e1850b3-92d5-11e9-8eae-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "1999-08-26 13:12:00.000",
+      "location": "1815",
+      "width": 4128,
+      "height": 2662,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0014.jpg"
+    },
+    {
+      "image_id": "3e239bd8-92d5-11e9-ac42-000d3a74c7de",
+      "wcs_id": "idn-001-d0151-i002034",
+      "file_name": "animals/0326/0176.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e239bd9-92d5-11e9-9292-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e239bd8-92d5-11e9-ac42-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": NaN,
+      "location": "1829",
+      "width": 1728,
+      "height": 1168,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0015.jpg"
+    },
+    {
+      "image_id": "3e3af405-92d5-11e9-9be7-000d3a74c7de",
+      "wcs_id": "idn-001-d0050-i002642",
+      "file_name": "animals/0326/0690.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e3af406-92d5-11e9-841a-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e3af405-92d5-11e9-9be7-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-01-10 06:14:00.000",
+      "location": "1862",
+      "width": 4261,
+      "height": 2640,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0016.jpg"
+    },
+    {
+      "image_id": "3e457b3a-92d5-11e9-b6e6-000d3a74c7de",
+      "wcs_id": "idn-001-d0103-i002894",
+      "file_name": "animals/0326/0930.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e457b3b-92d5-11e9-b3d8-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e457b3a-92d5-11e9-b6e6-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-02-29 18:46:00.000",
+      "location": "1885",
+      "width": 4009,
+      "height": 2720,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0017.jpg"
+    },
+    {
+      "image_id": "3e4c800a-92d5-11e9-ba9d-000d3a74c7de",
+      "wcs_id": "idn-001-d0115-i003064",
+      "file_name": "animals/0326/1079.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e4c800b-92d5-11e9-953e-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e4c800a-92d5-11e9-ba9d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-03-24 15:10:00.000",
+      "location": "1891",
+      "width": 4000,
+      "height": 2658,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0018.jpg"
+    },
+    {
+      "image_id": "3e4d1c4b-92d5-11e9-a053-000d3a74c7de",
+      "wcs_id": "idn-001-d0118-i003080",
+      "file_name": "animals/0326/1093.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e4d1c4c-92d5-11e9-b093-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e4d1c4b-92d5-11e9-a053-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-03-14 14:25:00.000",
+      "location": "1893",
+      "width": 4044,
+      "height": 2676,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0019.jpg"
+    },
+    {
+      "image_id": "3e4d4352-92d5-11e9-92bf-000d3a74c7de",
+      "wcs_id": "idn-001-d0118-i003082",
+      "file_name": "animals/0326/1095.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e4d4353-92d5-11e9-a85a-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e4d4352-92d5-11e9-92bf-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-03-19 13:18:00.000",
+      "location": "1893",
+      "width": 4018,
+      "height": 2684,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0020.jpg"
+    },
+    {
+      "image_id": "3e4d6a62-92d5-11e9-811f-000d3a74c7de",
+      "wcs_id": "idn-001-d0118-i003085",
+      "file_name": "animals/0326/1098.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e4d6a63-92d5-11e9-9e58-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e4d6a62-92d5-11e9-811f-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-03-24 12:40:00.000",
+      "location": "1893",
+      "width": 4018,
+      "height": 2684,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0021.jpg"
+    },
+    {
+      "image_id": "3e53ac20-92d5-11e9-8c07-000d3a74c7de",
+      "wcs_id": "idn-001-d0041-i003245",
+      "file_name": "animals/0326/1237.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e53ac21-92d5-11e9-9cd4-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e53ac20-92d5-11e9-8c07-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-05-05 09:17:00.000",
+      "location": "1905",
+      "width": 4018,
+      "height": 2738,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0022.jpg"
+    },
+    {
+      "image_id": "3e61b602-92d5-11e9-a24a-000d3a74c7de",
+      "wcs_id": "idn-001-d0374-i003581",
+      "file_name": "animals/0326/1541.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e61b603-92d5-11e9-98f1-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e61b602-92d5-11e9-a24a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-10-21 22:31:00.000",
+      "location": "1932",
+      "width": 4027,
+      "height": 2667,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0023.jpg"
+    },
+    {
+      "image_id": "3e6c8bae-92d5-11e9-adda-000d3a74c7de",
+      "wcs_id": "idn-001-d0318-i003830",
+      "file_name": "animals/0326/1771.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e6c8baf-92d5-11e9-a762-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e6c8bae-92d5-11e9-adda-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-10-23 15:13:00.000",
+      "location": "1940",
+      "width": 4018,
+      "height": 2702,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0024.jpg"
+    },
+    {
+      "image_id": "3e88298b-92d5-11e9-ac32-000d3a74c7de",
+      "wcs_id": "idn-001-d0326-i004496",
+      "file_name": "animals/0327/0373.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3e88298c-92d5-11e9-ad4e-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3e88298b-92d5-11e9-ac32-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2000-12-16 09:00:00.000",
+      "location": "1966",
+      "width": 4044,
+      "height": 2693,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0025.jpg"
+    },
+    {
+      "image_id": "3ea48b8a-92d5-11e9-a68f-000d3a74c7de",
+      "wcs_id": "idn-001-d0524-i005228",
+      "file_name": "animals/0327/1017.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3ea48b8b-92d5-11e9-b943-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3ea48b8a-92d5-11e9-a68f-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2001-04-24 13:13:00.000",
+      "location": "2001",
+      "width": 4000,
+      "height": 2693,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0026.jpg"
+    },
+    {
+      "image_id": "3ea9464d-92d5-11e9-b35d-000d3a74c7de",
+      "wcs_id": "idn-001-d0532-i005333",
+      "file_name": "animals/0327/1116.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3ea9464e-92d5-11e9-afaa-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3ea9464d-92d5-11e9-b35d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2001-05-02 13:20:00.000",
+      "location": "2008",
+      "width": 4062,
+      "height": 2667,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0027.jpg"
+    },
+    {
+      "image_id": "3ec5a7fc-92d5-11e9-856b-000d3a74c7de",
+      "wcs_id": "idn-001-d0308-i005988",
+      "file_name": "animals/0327/1743.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3ec5a7fd-92d5-11e9-8feb-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3ec5a7fc-92d5-11e9-856b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2001-08-24 06:36:00.000",
+      "location": "2059",
+      "width": 3991,
+      "height": 2667,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0028.jpg"
+    },
+    {
+      "image_id": "3ed007f8-92d5-11e9-9008-000d3a74c7de",
+      "wcs_id": "idn-001-d0459-i006213",
+      "file_name": "animals/0327/1960.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3ed007f9-92d5-11e9-9677-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3ed007f8-92d5-11e9-9008-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-01-15 05:34:00.000",
+      "location": "2071",
+      "width": 3982,
+      "height": 2667,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0029.jpg"
+    },
+    {
+      "image_id": "3f0967f2-92d5-11e9-85e6-000d3a74c7de",
+      "wcs_id": "idn-001-d0688-i007506",
+      "file_name": "animals/0328/1191.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f0967f3-92d5-11e9-bd28-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f0967f2-92d5-11e9-85e6-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-09-04 11:32:00.000",
+      "location": "2159",
+      "width": 4036,
+      "height": 2685,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0030.jpg"
+    },
+    {
+      "image_id": "3f098f14-92d5-11e9-8fa8-000d3a74c7de",
+      "wcs_id": "idn-001-d0688-i007510",
+      "file_name": "animals/0328/1195.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f098f15-92d5-11e9-a147-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f098f14-92d5-11e9-8fa8-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-09-13 08:40:00.000",
+      "location": "2159",
+      "width": 4124,
+      "height": 2729,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0031.jpg"
+    },
+    {
+      "image_id": "3f09dcb1-92d5-11e9-895d-000d3a74c7de",
+      "wcs_id": "idn-001-d0688-i007516",
+      "file_name": "animals/0328/1201.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f09dcb2-92d5-11e9-a3d2-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f09dcb1-92d5-11e9-895d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-09-22 23:32:00.000",
+      "location": "2159",
+      "width": 4045,
+      "height": 2729,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0032.jpg"
+    },
+    {
+      "image_id": "3f0b3c42-92d5-11e9-8c81-000d3a74c7de",
+      "wcs_id": "idn-001-d0706-i007550",
+      "file_name": "animals/0328/1232.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f0b3c43-92d5-11e9-a3f7-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f0b3c42-92d5-11e9-8c81-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-09-22 23:38:00.000",
+      "location": "2161",
+      "width": 4097,
+      "height": 2692,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0033.jpg"
+    },
+    {
+      "image_id": "3f18aa04-92d5-11e9-a66c-000d3a74c7de",
+      "wcs_id": "idn-001-d0649-i007862",
+      "file_name": "animals/0328/1529.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f18aa05-92d5-11e9-b2d3-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f18aa04-92d5-11e9-a66c-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2002-12-05 17:37:00.000",
+      "location": "2187",
+      "width": 4203,
+      "height": 2870,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0034.jpg"
+    },
+    {
+      "image_id": "3f1e760e-92d5-11e9-921b-000d3a74c7de",
+      "wcs_id": "idn-001-d0561-i008049",
+      "file_name": "animals/0328/1661.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f1e760f-92d5-11e9-9198-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f1e760e-92d5-11e9-921b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-01-09 13:45:00.000",
+      "location": "2211",
+      "width": 3939,
+      "height": 2703,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0035.jpg"
+    },
+    {
+      "image_id": "3f1e9d1f-92d5-11e9-aa3d-000d3a74c7de",
+      "wcs_id": "idn-001-d0572-i008054",
+      "file_name": "animals/0328/1666.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f1e9d20-92d5-11e9-8d7c-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f1e9d1f-92d5-11e9-aa3d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-01-10 11:24:00.000",
+      "location": "2212",
+      "width": 3974,
+      "height": 2747,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0036.jpg"
+    },
+    {
+      "image_id": "3f1f6096-92d5-11e9-8acd-000d3a74c7de",
+      "wcs_id": "idn-001-d0598-i008083",
+      "file_name": "animals/0328/1683.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f1f6097-92d5-11e9-93d3-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f1f6096-92d5-11e9-8acd-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-02-24 06:02:00.000",
+      "location": "2215",
+      "width": 4036,
+      "height": 2659,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0037.jpg"
+    },
+    {
+      "image_id": "3f210e31-92d5-11e9-a914-000d3a74c7de",
+      "wcs_id": "idn-001-d0604-i008129",
+      "file_name": "animals/0328/1721.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f210e32-92d5-11e9-ae50-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f210e31-92d5-11e9-a914-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-02-24 08:13:00.000",
+      "location": "2224",
+      "width": 4027,
+      "height": 2694,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0038.jpg"
+    },
+    {
+      "image_id": "3f215c67-92d5-11e9-93c9-000d3a74c7de",
+      "wcs_id": "idn-001-d0595-i008134",
+      "file_name": "animals/0328/1726.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f215c68-92d5-11e9-8065-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f215c67-92d5-11e9-93c9-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-03-11 21:28:00.000",
+      "location": "2225",
+      "width": 3974,
+      "height": 2712,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0039.jpg"
+    },
+    {
+      "image_id": "3f2e7be6-92d5-11e9-b549-000d3a74c7de",
+      "wcs_id": "idn-001-d0587-i008428",
+      "file_name": "animals/0328/1969.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f2e7be7-92d5-11e9-ad4c-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f2e7be6-92d5-11e9-b549-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-06-03 10:04:00.000",
+      "location": "2247",
+      "width": 600,
+      "height": 400,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0040.jpg"
+    },
+    {
+      "image_id": "3f2ea36f-92d5-11e9-8635-000d3a74c7de",
+      "wcs_id": "idn-001-d0592-i008439",
+      "file_name": "animals/0328/1972.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f2ea370-92d5-11e9-bb99-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f2ea36f-92d5-11e9-8635-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-06-03 10:14:00.000",
+      "location": "2248",
+      "width": 600,
+      "height": 400,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0041.jpg"
+    },
+    {
+      "image_id": "3f3113d2-92d5-11e9-96db-000d3a74c7de",
+      "wcs_id": "idn-001-d0591-i008532",
+      "file_name": "animals/0329/0030.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f313aac-92d5-11e9-99f1-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f3113d2-92d5-11e9-96db-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-06-03 08:17:00.000",
+      "location": "2253",
+      "width": 700,
+      "height": 466,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0042.jpg"
+    },
+    {
+      "image_id": "3f429fee-92d5-11e9-a4ee-000d3a74c7de",
+      "wcs_id": "idn-001-d0809-i008934",
+      "file_name": "animals/0329/0397.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f429fef-92d5-11e9-945e-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f429fee-92d5-11e9-a4ee-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-07-05 08:58:00.000",
+      "location": "2278",
+      "width": 828,
+      "height": 544,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0043.jpg"
+    },
+    {
+      "image_id": "3f43ff95-92d5-11e9-83a5-000d3a74c7de",
+      "wcs_id": "idn-001-d0862-i009113",
+      "file_name": "animals/0329/0425.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f43ff96-92d5-11e9-a59b-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f43ff95-92d5-11e9-83a5-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2003-08-15 23:21:00.000",
+      "location": "2289",
+      "width": 600,
+      "height": 400,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0044.jpg"
+    },
+    {
+      "image_id": "3f6ae88c-92d5-11e9-97f3-000d3a74c7de",
+      "wcs_id": "idn-001-d0714-i010069",
+      "file_name": "animals/0329/1270.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6ae88d-92d5-11e9-a800-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6ae88c-92d5-11e9-97f3-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 18:22:00.000",
+      "location": "2363",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0045.jpg"
+    },
+    {
+      "image_id": "3f6b5dab-92d5-11e9-ae3d-000d3a74c7de",
+      "wcs_id": "idn-001-d0712-i010083",
+      "file_name": "animals/0329/1283.jpg",
+      "annotation_information": {
+        "count": 3,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6b5dac-92d5-11e9-aa59-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6b5dab-92d5-11e9-ae3d-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 12:16:00.000",
+      "location": "2364",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0046.jpg"
+    },
+    {
+      "image_id": "3f6b84d2-92d5-11e9-9cf6-000d3a74c7de",
+      "wcs_id": "idn-001-d0712-i010084",
+      "file_name": "animals/0329/1284.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6b84d3-92d5-11e9-afa8-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6b84d2-92d5-11e9-9cf6-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 16:21:00.000",
+      "location": "2364",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0047.jpg"
+    },
+    {
+      "image_id": "3f6b84d4-92d5-11e9-8878-000d3a74c7de",
+      "wcs_id": "idn-001-d0712-i010085",
+      "file_name": "animals/0329/1285.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6b84d5-92d5-11e9-9286-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6b84d4-92d5-11e9-8878-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 16:27:00.000",
+      "location": "2364",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0048.jpg"
+    },
+    {
+      "image_id": "3f6b84d6-92d5-11e9-b11a-000d3a74c7de",
+      "wcs_id": "idn-001-d0712-i010086",
+      "file_name": "animals/0329/1286.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6b84d7-92d5-11e9-a453-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6b84d6-92d5-11e9-b11a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 16:29:00.000",
+      "location": "2364",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0049.jpg"
+    },
+    {
+      "image_id": "3f6b84d8-92d5-11e9-868b-000d3a74c7de",
+      "wcs_id": "idn-001-d0712-i010087",
+      "file_name": "animals/0329/1287.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f6b84d9-92d5-11e9-bea4-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f6b84d8-92d5-11e9-868b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-04-12 16:32:00.000",
+      "location": "2364",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0050.jpg"
+    },
+    {
+      "image_id": "3f7f0d10-92d5-11e9-b726-000d3a74c7de",
+      "wcs_id": "idn-001-d0729-i010584",
+      "file_name": "animals/0329/1723.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f7f0d11-92d5-11e9-9894-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f7f0d10-92d5-11e9-b726-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-08-11 00:00:00.000",
+      "location": "2396",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0051.jpg"
+    },
+    {
+      "image_id": "3f80bb08-92d5-11e9-a1d9-000d3a74c7de",
+      "wcs_id": "idn-001-d0740-i010620",
+      "file_name": "animals/0329/1749.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f80bb09-92d5-11e9-84de-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f80bb08-92d5-11e9-a1d9-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-08-12 06:23:00.000",
+      "location": "2399",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0052.jpg"
+    },
+    {
+      "image_id": "3f85ead8-92d5-11e9-9ad9-000d3a74c7de",
+      "wcs_id": "idn-001-d0733-i010745",
+      "file_name": "animals/0329/1863.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f85ead9-92d5-11e9-86fc-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f85ead8-92d5-11e9-9ad9-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-08-26 06:32:00.000",
+      "location": "2409",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0053.jpg"
+    },
+    {
+      "image_id": "3f91835c-92d5-11e9-9b59-000d3a74c7de",
+      "wcs_id": "idn-001-d0981-i011010",
+      "file_name": "animals/0330/0118.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f91835d-92d5-11e9-9926-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f91835c-92d5-11e9-9b59-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-09-24 10:10:00.000",
+      "location": "2425",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0054.jpg"
+    },
+    {
+      "image_id": "3f9a5d9c-92d5-11e9-b199-000d3a74c7de",
+      "wcs_id": "idn-001-d1050-i011216",
+      "file_name": "animals/0330/0317.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3f9a5d9d-92d5-11e9-8ffc-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3f9a5d9c-92d5-11e9-b199-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2004-11-23 10:14:00.000",
+      "location": "2437",
+      "width": 1602,
+      "height": 1052,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0055.jpg"
+    },
+    {
+      "image_id": "3fc1bb1c-92d5-11e9-bfd8-000d3a74c7de",
+      "wcs_id": "idn-001-d0970-i012128",
+      "file_name": "animals/0330/1169.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "unknown",
+        "id": "3fc1bb1d-92d5-11e9-88fd-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "3fc1bb1c-92d5-11e9-bfd8-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2006-04-18 10:24:00.000",
+      "location": "2535",
+      "width": 3823,
+      "height": 2684,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0056.jpg"
+    },
+    {
+      "image_id": "58ed48b0-92d5-11e9-950b-000d3a74c7de",
+      "wcs_id": "idn-003-d0005-i000302",
+      "file_name": "animals/0399/1924.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58ed48b1-92d5-11e9-aa78-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58ed48b0-92d5-11e9-950b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:26:34.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0057.jpg"
+    },
+    {
+      "image_id": "58ed48b2-92d5-11e9-bdb6-000d3a74c7de",
+      "wcs_id": "idn-003-d0005-i000303",
+      "file_name": "animals/0399/1925.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58ed48b3-92d5-11e9-90e7-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58ed48b2-92d5-11e9-bdb6-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:26:39.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0058.jpg"
+    },
+    {
+      "image_id": "58ed48b4-92d5-11e9-a59b-000d3a74c7de",
+      "wcs_id": "idn-003-d0005-i000304",
+      "file_name": "animals/0399/1926.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58ed6fbe-92d5-11e9-ad8b-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58ed48b4-92d5-11e9-a59b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:26:46.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0059.jpg"
+    },
+    {
+      "image_id": "58f07cfb-92d5-11e9-83d4-000d3a74c7de",
+      "wcs_id": "idn-003-d0006-i000378",
+      "file_name": "animals/0399/1998.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58f07cfc-92d5-11e9-a040-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58f07cfb-92d5-11e9-83d4-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:21:34.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0060.jpg"
+    },
+    {
+      "image_id": "58f07cfd-92d5-11e9-ba75-000d3a74c7de",
+      "wcs_id": "idn-003-d0006-i000379",
+      "file_name": "animals/0399/1999.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58f07cfe-92d5-11e9-89a2-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58f07cfd-92d5-11e9-ba75-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:21:39.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0061.jpg"
+    },
+    {
+      "image_id": "58f07cff-92d5-11e9-9924-000d3a74c7de",
+      "wcs_id": "idn-003-d0006-i000380",
+      "file_name": "animals/0400/0000.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58f07d00-92d5-11e9-979f-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58f07cff-92d5-11e9-9924-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-02 13:21:44.000",
+      "location": "2839",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0062.jpg"
+    },
+    {
+      "image_id": "58fb2b62-92d5-11e9-a5dc-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000605",
+      "file_name": "animals/0400/0223.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb5274-92d5-11e9-a351-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb2b62-92d5-11e9-a5dc-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:38:15.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0063.jpg"
+    },
+    {
+      "image_id": "58fb5275-92d5-11e9-9c84-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000606",
+      "file_name": "animals/0400/0224.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb5276-92d5-11e9-994f-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb5275-92d5-11e9-9c84-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:38:21.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0064.jpg"
+    },
+    {
+      "image_id": "58fb5277-92d5-11e9-8265-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000607",
+      "file_name": "animals/0400/0225.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb5278-92d5-11e9-aa5c-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb5277-92d5-11e9-8265-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:38:26.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0065.jpg"
+    },
+    {
+      "image_id": "58fb5279-92d5-11e9-862a-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000608",
+      "file_name": "animals/0400/0226.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb527a-92d5-11e9-aa86-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb5279-92d5-11e9-862a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:38:51.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0066.jpg"
+    },
+    {
+      "image_id": "58fb797a-92d5-11e9-9fbd-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000609",
+      "file_name": "animals/0400/0227.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb797b-92d5-11e9-99dd-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb797a-92d5-11e9-9fbd-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:38:55.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0067.jpg"
+    },
+    {
+      "image_id": "58fb797c-92d5-11e9-aa80-000d3a74c7de",
+      "wcs_id": "idn-003-d0007-i000610",
+      "file_name": "animals/0400/0228.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "58fb797d-92d5-11e9-982c-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "58fb797c-92d5-11e9-aa80-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:39:00.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0068.jpg"
+    },
+    {
+      "image_id": "5902093a-92d5-11e9-8cbd-000d3a74c7de",
+      "wcs_id": "idn-003-d0008-i000760",
+      "file_name": "animals/0400/0377.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5902093b-92d5-11e9-84bf-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5902093a-92d5-11e9-8cbd-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:39:43.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0069.jpg"
+    },
+    {
+      "image_id": "5902093c-92d5-11e9-80af-000d3a74c7de",
+      "wcs_id": "idn-003-d0008-i000761",
+      "file_name": "animals/0400/0378.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5902093d-92d5-11e9-9974-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5902093c-92d5-11e9-80af-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:39:48.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0070.jpg"
+    },
+    {
+      "image_id": "5902093e-92d5-11e9-8365-000d3a74c7de",
+      "wcs_id": "idn-003-d0008-i000762",
+      "file_name": "animals/0400/0379.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5902304a-92d5-11e9-b321-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5902093e-92d5-11e9-8365-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:39:53.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0071.jpg"
+    },
+    {
+      "image_id": "5902304b-92d5-11e9-bbda-000d3a74c7de",
+      "wcs_id": "idn-003-d0008-i000763",
+      "file_name": "animals/0400/0380.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5902304c-92d5-11e9-9b64-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5902304b-92d5-11e9-bbda-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-24 08:40:20.000",
+      "location": "2840",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0072.jpg"
+    },
+    {
+      "image_id": "5912f8a8-92d5-11e9-b2a5-000d3a74c7de",
+      "wcs_id": "idn-003-d0009-i001144",
+      "file_name": "animals/0400/0758.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59131fb6-92d5-11e9-8001-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5912f8a8-92d5-11e9-b2a5-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:10:19.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0073.jpg"
+    },
+    {
+      "image_id": "59131fb7-92d5-11e9-91b2-000d3a74c7de",
+      "wcs_id": "idn-003-d0009-i001145",
+      "file_name": "animals/0400/0759.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59131fb8-92d5-11e9-a33b-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59131fb7-92d5-11e9-91b2-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:10:23.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0074.jpg"
+    },
+    {
+      "image_id": "59131fb9-92d5-11e9-ba26-000d3a74c7de",
+      "wcs_id": "idn-003-d0009-i001146",
+      "file_name": "animals/0400/0760.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59131fba-92d5-11e9-823d-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59131fb9-92d5-11e9-ba26-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:10:28.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0075.jpg"
+    },
+    {
+      "image_id": "59171752-92d5-11e9-8be6-000d3a74c7de",
+      "wcs_id": "idn-003-d0010-i001224",
+      "file_name": "animals/0400/0837.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59171753-92d5-11e9-88ea-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59171752-92d5-11e9-8be6-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:12:58.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0076.jpg"
+    },
+    {
+      "image_id": "59171754-92d5-11e9-ae8e-000d3a74c7de",
+      "wcs_id": "idn-003-d0010-i001225",
+      "file_name": "animals/0400/0838.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59171755-92d5-11e9-a160-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59171754-92d5-11e9-ae8e-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:13:01.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0077.jpg"
+    },
+    {
+      "image_id": "59171756-92d5-11e9-bd15-000d3a74c7de",
+      "wcs_id": "idn-003-d0010-i001226",
+      "file_name": "animals/0400/0839.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59171757-92d5-11e9-b72b-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59171756-92d5-11e9-bd15-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-03 18:13:04.000",
+      "location": "2841",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0078.jpg"
+    },
+    {
+      "image_id": "591ae7e8-92d5-11e9-b28b-000d3a74c7de",
+      "wcs_id": "idn-003-d0011-i001311",
+      "file_name": "animals/0400/0924.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "591b0ef6-92d5-11e9-8412-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "591ae7e8-92d5-11e9-b28b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:10:56.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0079.jpg"
+    },
+    {
+      "image_id": "591b0ef7-92d5-11e9-b2c7-000d3a74c7de",
+      "wcs_id": "idn-003-d0011-i001312",
+      "file_name": "animals/0400/0925.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "591b0ef8-92d5-11e9-9275-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "591b0ef7-92d5-11e9-b2c7-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:10:59.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0080.jpg"
+    },
+    {
+      "image_id": "591b0ef9-92d5-11e9-9d4f-000d3a74c7de",
+      "wcs_id": "idn-003-d0011-i001313",
+      "file_name": "animals/0400/0926.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "591b0efa-92d5-11e9-b9f3-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "591b0ef9-92d5-11e9-9d4f-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:11:01.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0081.jpg"
+    },
+    {
+      "image_id": "59254824-92d5-11e9-9363-000d3a74c7de",
+      "wcs_id": "idn-003-d0012-i001548",
+      "file_name": "animals/0400/1161.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59254825-92d5-11e9-9206-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59254824-92d5-11e9-9363-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:10:47.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0082.jpg"
+    },
+    {
+      "image_id": "59256f2c-92d5-11e9-92fa-000d3a74c7de",
+      "wcs_id": "idn-003-d0012-i001549",
+      "file_name": "animals/0400/1162.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59256f2d-92d5-11e9-b5cd-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59256f2c-92d5-11e9-92fa-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:10:52.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0083.jpg"
+    },
+    {
+      "image_id": "59256f2e-92d5-11e9-8075-000d3a74c7de",
+      "wcs_id": "idn-003-d0012-i001550",
+      "file_name": "animals/0400/1163.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "59256f2f-92d5-11e9-a222-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59256f2e-92d5-11e9-8075-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-16 13:10:55.000",
+      "location": "2842",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0084.jpg"
+    },
+    {
+      "image_id": "593107f6-92d5-11e9-8cf5-000d3a74c7de",
+      "wcs_id": "c2768566.jpg",
+      "file_name": "animals/0400/1416.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "593107f7-92d5-11e9-8f9d-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593107f6-92d5-11e9-8cf5-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-03-27 19:02:46.000",
+      "location": "2846",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0085.jpg"
+    },
+    {
+      "image_id": "593797a6-92d5-11e9-856b-000d3a74c7de",
+      "wcs_id": "d0730426.jpg",
+      "file_name": "animals/0400/1552.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "593797a7-92d5-11e9-a1fe-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593797a6-92d5-11e9-856b-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:27:06.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0086.jpg"
+    },
+    {
+      "image_id": "593797a8-92d5-11e9-907f-000d3a74c7de",
+      "wcs_id": "d0730433.jpg",
+      "file_name": "animals/0400/1553.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "593797a9-92d5-11e9-9394-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593797a8-92d5-11e9-907f-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:27:13.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0087.jpg"
+    },
+    {
+      "image_id": "593797aa-92d5-11e9-8b16-000d3a74c7de",
+      "wcs_id": "d0730439.jpg",
+      "file_name": "animals/0400/1554.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5937beb0-92d5-11e9-a422-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593797aa-92d5-11e9-8b16-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:27:19.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0088.jpg"
+    },
+    {
+      "image_id": "5937beb1-92d5-11e9-98fd-000d3a74c7de",
+      "wcs_id": "d0960243.jpg",
+      "file_name": "animals/0400/1555.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "adult",
+        "id": "5937beb2-92d5-11e9-8886-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937beb1-92d5-11e9-98fd-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:44:03.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0089.jpg"
+    },
+    {
+      "image_id": "5937beb3-92d5-11e9-8737-000d3a74c7de",
+      "wcs_id": "d0960267.jpg",
+      "file_name": "animals/0400/1556.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "adult",
+        "id": "5937beb4-92d5-11e9-a721-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937beb3-92d5-11e9-8737-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:44:27.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0090.jpg"
+    },
+    {
+      "image_id": "5937beb5-92d5-11e9-b607-000d3a74c7de",
+      "wcs_id": "d0960287.jpg",
+      "file_name": "animals/0400/1557.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "adult",
+        "id": "5937beb6-92d5-11e9-bd1d-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937beb5-92d5-11e9-b607-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:44:47.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0091.jpg"
+    },
+    {
+      "image_id": "5937e5c2-92d5-11e9-9ab8-000d3a74c7de",
+      "wcs_id": "d0960305.jpg",
+      "file_name": "animals/0400/1558.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5937e5c3-92d5-11e9-84af-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937e5c2-92d5-11e9-9ab8-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:45:05.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0092.jpg"
+    },
+    {
+      "image_id": "5937e5c4-92d5-11e9-8843-000d3a74c7de",
+      "wcs_id": "d0960334.jpg",
+      "file_name": "animals/0400/1559.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5937e5c5-92d5-11e9-9361-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937e5c4-92d5-11e9-8843-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:45:34.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0093.jpg"
+    },
+    {
+      "image_id": "5937e5c6-92d5-11e9-b911-000d3a74c7de",
+      "wcs_id": "d0960393.jpg",
+      "file_name": "animals/0400/1560.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5937e5c7-92d5-11e9-8ea3-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5937e5c6-92d5-11e9-b911-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:46:33.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0094.jpg"
+    },
+    {
+      "image_id": "593833ec-92d5-11e9-9be2-000d3a74c7de",
+      "wcs_id": "d2959263.jpg",
+      "file_name": "animals/0400/1568.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "593833ed-92d5-11e9-8275-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593833ec-92d5-11e9-9be2-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-29 16:27:43.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0095.jpg"
+    },
+    {
+      "image_id": "59385afa-92d5-11e9-b831-000d3a74c7de",
+      "wcs_id": "d3020918.jpg",
+      "file_name": "animals/0400/1569.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "unknown",
+        "age": "adult",
+        "id": "59385afb-92d5-11e9-b795-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "59385afa-92d5-11e9-b831-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-30 05:48:38.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0096.jpg"
+    },
+    {
+      "image_id": "5939ba87-92d5-11e9-b094-000d3a74c7de",
+      "wcs_id": "d0730200.jpg",
+      "file_name": "animals/0400/1601.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5939ba88-92d5-11e9-8752-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5939ba87-92d5-11e9-b094-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:23:20.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0097.jpg"
+    },
+    {
+      "image_id": "5939ba89-92d5-11e9-b38c-000d3a74c7de",
+      "wcs_id": "d0730205.jpg",
+      "file_name": "animals/0400/1602.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5939ba8a-92d5-11e9-aa1a-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5939ba89-92d5-11e9-b38c-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:23:25.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0098.jpg"
+    },
+    {
+      "image_id": "5939ba8b-92d5-11e9-bf0a-000d3a74c7de",
+      "wcs_id": "d0730211.jpg",
+      "file_name": "animals/0400/1603.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "5939ba8c-92d5-11e9-a6d7-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "5939ba8b-92d5-11e9-bf0a-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-07 08:23:31.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0099.jpg"
+    },
+    {
+      "image_id": "593a08a4-92d5-11e9-9d9f-000d3a74c7de",
+      "wcs_id": "d0960023.jpg",
+      "file_name": "animals/0400/1607.jpg",
+      "annotation_information": {
+        "count": 1,
+        "sex": "male",
+        "age": "adult",
+        "id": "593a08a5-92d5-11e9-a269-000d3a74c7de",
+        "category_id": 154,
+        "image_id": "593a08a4-92d5-11e9-9d9f-000d3a74c7de"
+      },
+      "category_id": 154,
+      "category_name": "panthera tigris",
+      "datetime": "2010-04-09 16:40:23.000",
+      "location": "2847",
+      "width": 1600,
+      "height": 1200,
+      "local_path": "data/raw/wcs_tiger_first_100/image_0100.jpg"
+    }
+  ]
+}

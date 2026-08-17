@@ -1,0 +1,86 @@
+[
+  {
+    "alert_id": "ALT_0F6EC6C6",
+    "candidate_id": "CANDIDATE_003",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_003. Last seen 2000-01-10 06:14:00 (3762 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_21A5DABA",
+    "candidate_id": "CANDIDATE_005",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_005. Last seen 2003-03-11 21:28:00 (2606 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_A095917E",
+    "candidate_id": "CANDIDATE_004",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_004. Last seen 2002-09-04 11:32:00 (2794 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_AE82ECA9",
+    "candidate_id": "CANDIDATE_006",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_006. Last seen 2003-06-03 10:04:00 (2522 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_BB818227",
+    "candidate_id": "CANDIDATE_007",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_007. Last seen 2003-07-05 08:58:00 (2490 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_C0F64649",
+    "candidate_id": "CANDIDATE_008",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_008. Last seen 2004-09-24 10:10:00 (2043 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  },
+  {
+    "alert_id": "ALT_C9D4168F",
+    "candidate_id": "CANDIDATE_001",
+    "alert_type": "POTENTIAL_PROLONGED_ABSENCE",
+    "severity": "WARNING",
+    "status": "REVIEW_REQUIRED",
+    "evaluability": "EVALUABLE",
+    "confidence": "RULE_BASED",
+    "confidence_basis": "RULE_BASED",
+    "description": "Potential prolonged absence detected for candidate CANDIDATE_001. Last seen 1999-08-26 13:12:00 (3899 days ago, threshold: 30 days).",
+    "generated_at": "2026-08-17T16:50:35.566599"
+  }
+]
